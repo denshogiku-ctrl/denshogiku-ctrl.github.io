@@ -8,7 +8,9 @@ on:
     paths: ['tools/**', 'data/curated.csv', '.github/workflows/update-seido.yml']
 permissions:
   contents: write
-concurrency: seido
+concurrency:
+  group: seido
+  cancel-in-progress: true
 jobs:
   update:
     runs-on: ubuntu-latest
