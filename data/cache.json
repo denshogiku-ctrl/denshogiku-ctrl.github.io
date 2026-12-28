@@ -3,6 +3,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0W2x000005iqyXEAQ",
 "industry": "金融業、保険業",
+"institution_name": "EMPの普及促進に係る補助金",
 "stamp": "2027-05-31T14:59:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "販路拡大・海外展開をしたい"
@@ -11,6 +12,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0W2x000007CStEEAW",
 "industry": "農業、林業",
+"institution_name": "農林水産物認証取得支援事業（農家認証取得支援事業）補助金",
 "stamp": "2026-12-28T08:00:00.000Z",
 "subsidy_rate": "1/2以内",
 "use_purpose": "販路拡大・海外展開をしたい"
@@ -19,6 +21,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0W2x000007CStOEAW",
 "industry": "漁業",
+"institution_name": "農林水産物認証取得支援事業（水産認証取得支援事業）補助金",
 "stamp": "2026-12-28T08:00:00.000Z",
 "subsidy_rate": "2/3以内",
 "use_purpose": "販路拡大・海外展開をしたい"
@@ -27,6 +30,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0W5h00000UbQnPEAV",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "東京都障害者安定雇用奨励金",
 "stamp": "2034-03-31T08:00:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "雇用・職場環境を改善したい"
@@ -35,6 +39,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0W5h00000UbQnSEAV",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "東京都難病・がん患者就業支援奨励金",
 "stamp": "2030-03-31T14:45:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "雇用・職場環境を改善したい"
@@ -43,6 +48,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0W5h00000UbQnXEAV",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "東京都中小企業障害者雇用支援助成金",
 "stamp": "2029-03-31T14:59:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "人材育成を行いたい / 雇用・職場環境を改善したい"
@@ -51,6 +57,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0W5h00000ZuemGEAR",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 公務（他に分類されるものを除く） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "ゼロエミッション実現に向けた経営推進支援事業助成金",
 "stamp": "2027-01-29T08:00:00.000Z",
 "subsidy_rate": "助成対象と認められる経費の1/2以内",
 "use_purpose": "エコ・SDGs活動支援がほしい"
@@ -59,6 +66,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ2000000pejTMAQ",
 "industry": "医療、福祉",
+"institution_name": "救急搬送患者受入体制強化事業",
 "stamp": "2030-05-30T15:00:00.000Z",
 "subsidy_rate": "交付要綱等を参照とする",
 "use_purpose": "雇用・職場環境を改善したい"
@@ -67,6 +75,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ20000087jeOMAQ",
 "industry": "医療、福祉",
+"institution_name": "医療機関等におけるマイナンバーカード利活用推進事業",
 "stamp": "2027-03-31T14:59:00.000Z",
 "subsidy_rate": "1/4",
 "use_purpose": "設備整備・IT導入をしたい"
@@ -75,6 +84,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ2000008Av8bMAC",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "デジタル技術活用推進助成金",
 "stamp": "2029-02-14T15:00:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "設備整備・IT導入をしたい"
@@ -83,22 +93,16 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDHQZMA5",
 "industry": "医療、福祉",
+"institution_name": "在宅人工呼吸器使用難病患者非常用電源設備整備事業補助金",
 "stamp": "2026-12-28T14:59:00.000Z",
 "subsidy_rate": "10/10",
 "use_purpose": "設備整備・IT導入をしたい"
-},
-"a0WJ200000CDJWIMA5": {
-"first": "2026-12-28",
-"front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDJWIMA5",
-"industry": "農業、林業",
-"stamp": "2030-03-31T11:00:00.000Z",
-"subsidy_rate": "10%",
-"use_purpose": "新たな事業を行いたい"
 },
 "a0WJ200000CDK76MAH": {
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDK76MAH",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "東京都民間所業者に係る低公害・低燃費車導入促進補助金",
 "stamp": "2027-02-26T14:59:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "設備整備・IT導入をしたい / エコ・SDGs活動支援がほしい"
@@ -107,6 +111,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDK7KMAX",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "東京都環境保全資金融資あっせん",
 "stamp": "2027-03-31T14:59:00.000Z",
 "subsidy_rate": "貸付利率の1/2、信用保証料の2/3",
 "use_purpose": "エコ・SDGs活動支援がほしい"
@@ -115,6 +120,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDK7NMAX",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "中小企業の外国人従業員に対する研修等支援助成金",
 "stamp": "2027-01-14T14:59:00.000Z",
 "subsidy_rate": "1/2",
 "use_purpose": "人材育成を行いたい"
@@ -123,6 +129,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDK7OMAX",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "中小企業の外国人従業員に対する研修等支援助成金",
 "stamp": "2027-01-14T14:59:00.000Z",
 "subsidy_rate": "10/10",
 "use_purpose": "人材育成を行いたい"
@@ -131,6 +138,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDL8JMAX",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 公務（他に分類されるものを除く） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "脱炭素成長型経済構造移行推進対策費補助金",
 "stamp": "2027-02-28T14:59:00.000Z",
 "subsidy_rate": "公募要領を参照",
 "use_purpose": "エコ・SDGs活動支援がほしい"
@@ -139,6 +147,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDMQvMAP",
 "industry": "分類不能の産業 / 金融業、保険業",
+"institution_name": "フィンテック企業に対する海外進出支援事業",
 "stamp": "2027-01-29T15:00:00.000Z",
 "subsidy_rate": "2/3",
 "use_purpose": "新たな事業を行いたい / 販路拡大・海外展開をしたい / 研究開発・実証事業を行いたい"
@@ -147,6 +156,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDMSsMAP",
 "industry": "分類不能の産業 / 金融業、保険業",
+"institution_name": "デジタル証券（セキュリティトークン）市場拡大促進事業",
 "stamp": "2027-01-29T14:59:00.000Z",
 "subsidy_rate": "1/2",
 "use_purpose": "新たな事業を行いたい"
@@ -155,6 +165,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDNhQMAX",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "100億宣言",
 "stamp": "2029-03-31T14:59:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "新たな事業を行いたい / 販路拡大・海外展開をしたい / 事業を引き継ぎたい / 研究開発・実証事業を行いたい / 人材育成を行いたい / 資金繰りを改善したい / 雇用・職場環境を改善したい / 設備整備・IT導入をしたい"
@@ -163,6 +174,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDOrTMAX",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "東京都中小企業障害者雇用スタート支援奨励事業",
 "stamp": "2028-03-31T14:59:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "雇用・職場環境を改善したい"
@@ -171,6 +183,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDQuHMAX",
 "industry": "医療、福祉",
+"institution_name": "NBC災害・テロ対策設備整備費補助事業",
 "stamp": "2026-12-30T15:00:00.000Z",
 "subsidy_rate": "交付要綱等を参照とする",
 "use_purpose": "イベント・事業運営支援がほしい"
@@ -179,6 +192,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDRArMAP",
 "industry": "医療、福祉",
+"institution_name": "医療機関等におけるマイナンバーカード利活用推進事業",
 "stamp": "2027-03-31T14:59:00.000Z",
 "subsidy_rate": "1/4",
 "use_purpose": "設備整備・IT導入をしたい"
@@ -187,6 +201,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDRafMAH",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 公務（他に分類されるものを除く） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "危機管理対策促進事業_事業完了後の各種申請",
 "stamp": "2029-12-31T14:59:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "安全・防災対策支援がほしい / エコ・SDGs活動支援がほしい"
@@ -195,6 +210,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDVkeMAH",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 公務（他に分類されるものを除く） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "ものづくり補助金",
 "stamp": "2026-12-28T08:00:00.000Z",
 "subsidy_rate": "1/2 もしくは 2/3",
 "use_purpose": "新たな事業を行いたい / 販路拡大・海外展開をしたい / 設備整備・IT導入をしたい"
@@ -203,6 +219,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDVm7MAH",
 "industry": "医療、福祉",
+"institution_name": "東京都生産性向上・職場環境整備等支援事業補助金　消費税仕入控除税額報告",
 "stamp": "2027-03-31T14:59:00.000Z",
 "subsidy_rate": "1/2（施設・設備整備事業は2/3）",
 "use_purpose": "雇用・職場環境を改善したい / 設備整備・IT導入をしたい"
@@ -211,6 +228,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDVn4MAH",
 "industry": "農業、林業",
+"institution_name": "都城市農業資材等価格高騰緊急支援事業費補助金",
 "stamp": "2027-01-29T07:30:00.000Z",
 "subsidy_rate": "補助対象経費に5.3％を乗じて得た額の２分の１以内（1,000円未満切り捨て）",
 "use_purpose": "資金繰りを改善したい / 災害（自然災害、感染症等）支援がほしい"
@@ -219,6 +237,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDVn9MAH",
 "industry": "農業、林業",
+"institution_name": "都城市農業資材等価格高騰緊急支援事業費補助金",
 "stamp": "2027-01-29T07:30:00.000Z",
 "subsidy_rate": "補助対象経費に5.3％を乗じて得た額の２分の１以内（1,000円未満切り捨て）",
 "use_purpose": "資金繰りを改善したい / 災害（自然災害、感染症等）支援がほしい"
@@ -227,6 +246,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDWZ9MAP",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 公務（他に分類されるものを除く） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "脱炭素成長型経済構造移行推進対策費補助金",
 "stamp": "2026-12-31T14:59:00.000Z",
 "subsidy_rate": "公募要領を参照",
 "use_purpose": "エコ・SDGs活動支援がほしい"
@@ -235,22 +255,16 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDX4vMAH",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 公務（他に分類されるものを除く） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "ものづくり補助金",
 "stamp": "2027-03-23T08:00:00.000Z",
 "subsidy_rate": "1/2 もしくは 2/3",
 "use_purpose": "新たな事業を行いたい / 販路拡大・海外展開をしたい / 設備整備・IT導入をしたい"
-},
-"a0WJ200000CDXENMA5": {
-"first": "2026-12-28",
-"front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXENMA5",
-"industry": "情報通信業",
-"stamp": "2027-03-31T03:00:00.000Z",
-"subsidy_rate": "地理的・地形的難聴、外国波混信　２／３ 、都市型難聴　１／２",
-"use_purpose": "新たな事業を行いたい / 販路拡大・海外展開をしたい / イベント・事業運営支援がほしい / 事業を引き継ぎたい / 研究開発・実証事業を行いたい / 人材育成を行いたい / 資金繰りを改善したい / 雇用・職場環境を改善したい / 災害（自然災害、感染症等）支援がほしい / 安全・防災対策支援がほしい / まちづくり・地域振興支援がほしい / 設備整備・IT導入をしたい / エコ・SDGs活動支援がほしい / 教育・子育て・少子化支援がほしい / スポーツ・文化支援がほしい"
 },
 "a0WJ200000CDXEmMAP": {
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXEmMAP",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 公務（他に分類されるものを除く） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "中小企業人材スキルアップ支援事業",
 "stamp": "2027-02-28T15:00:00.000Z",
 "subsidy_rate": "事業内スキルアップ助成金：助成対象受講者1人1時間あたり800円(上限：事業外スキルアップ助成金と合計して150万円/社・年度) ◆ 事業外スキルアップ助成金：助成対象経費の2分の1または3分の2(上限：25,000円/1人1研修、事業内スキルアップ助成金と合計して150万円/社・年度) ◆ DXリスキリング助成金：助成対象経費の4分の3(上限：75,000円/1人1研修、100万円/社・年度)",
 "use_purpose": "人材育成を行いたい"
@@ -259,6 +273,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXFfMAP",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "京都市企業立地促進制度",
 "stamp": "2027-03-31T14:59:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "新たな事業を行いたい / 販路拡大・海外展開をしたい / 研究開発・実証事業を行いたい / 雇用・職場環境を改善したい"
@@ -267,6 +282,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXFgMAP",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "京都市企業立地促進制度",
 "stamp": "2027-03-31T14:59:00.000Z",
 "subsidy_rate": "家屋及び償却資産（土地を除く）に課税される固定資産税・都市計画税相当額の100％",
 "use_purpose": "新たな事業を行いたい / 販路拡大・海外展開をしたい / 研究開発・実証事業を行いたい / 雇用・職場環境を改善したい"
@@ -275,6 +291,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXFhMAP",
 "industry": "製造業 / 情報通信業",
+"institution_name": "京都市企業立地促進制度",
 "stamp": "2027-03-31T14:59:00.000Z",
 "subsidy_rate": "家屋及び償却資産（土地を除く）に課税される固定資産税・都市計画税相当額の100％～150%",
 "use_purpose": "新たな事業を行いたい / 販路拡大・海外展開をしたい / 研究開発・実証事業を行いたい / 雇用・職場環境を改善したい / 設備整備・IT導入をしたい"
@@ -283,22 +300,16 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXFiMAP",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "京都市企業立地促進制度",
 "stamp": "2027-03-31T14:59:00.000Z",
 "subsidy_rate": "シェアオフィス等の利用料の1/2 + 交通費の1/2",
 "use_purpose": "新たな事業を行いたい / 販路拡大・海外展開をしたい / 研究開発・実証事業を行いたい / 雇用・職場環境を改善したい"
-},
-"a0WJ200000CDXFjMAP": {
-"first": "2026-12-28",
-"front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXFjMAP",
-"industry": "情報通信業",
-"stamp": "2027-03-31T05:00:00.000Z",
-"subsidy_rate": "地方公共団体等　１／２、地上基幹放送事業者等　１／３、受信障害対策用中継局に係る事業を実施する場合において、条件不利地域かつ財政力指数０．５以下の市町村　２／３",
-"use_purpose": "安全・防災対策支援がほしい"
 },
 "a0WJ200000CDXH1MAP": {
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXH1MAP",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "熊谷市中小企業SDGs経営・ジギョケイ策定支援奨励金",
 "stamp": "2027-01-29T08:15:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "安全・防災対策支援がほしい / エコ・SDGs活動支援がほしい"
@@ -307,6 +318,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXK4MAP",
 "industry": "医療、福祉",
+"institution_name": "いわき市診療所開設・承継支援補助金",
 "stamp": "2030-03-31T14:45:00.000Z",
 "subsidy_rate": "補助対象経費の２／３以内。上限額は、分娩できる施設を有する産婦人科・産科又は小児科の場合、3,000万円。左記以外の診療科の場合、2,000万円。",
 "use_purpose": "新たな事業を行いたい / 事業を引き継ぎたい"
@@ -315,6 +327,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXMiMAP",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 公務（他に分類されるものを除く） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "中小企業人材スキルアップ支援事業",
 "stamp": "2027-02-28T15:00:00.000Z",
 "subsidy_rate": "助成対象経費の2分の1",
 "use_purpose": "人材育成を行いたい"
@@ -323,6 +336,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXRpMAP",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 公務（他に分類されるものを除く） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "脱炭素成長型経済構造移行推進対策費補助金",
 "stamp": "2027-01-29T08:00:00.000Z",
 "subsidy_rate": "差額の2/3、本体価格の1/2　公募要領参照",
 "use_purpose": "新たな事業を行いたい / イベント・事業運営支援がほしい / 事業を引き継ぎたい / 研究開発・実証事業を行いたい / 人材育成を行いたい / 資金繰りを改善したい / 雇用・職場環境を改善したい / 災害（自然災害、感染症等）支援がほしい / 安全・防災対策支援がほしい / まちづくり・地域振興支援がほしい / 設備整備・IT導入をしたい / エコ・SDGs活動支援がほしい"
@@ -331,6 +345,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXjzMAH",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "【福井県】次世代自動車普及促進事業補助金",
 "stamp": "2027-03-31T14:59:00.000Z",
 "subsidy_rate": "定額補助",
 "use_purpose": "設備整備・IT導入をしたい / エコ・SDGs活動支援がほしい"
@@ -339,6 +354,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXk8MAH",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "【飯塚市】海外展開支援事業費補助金",
 "stamp": "2027-03-31T00:55:00.000Z",
 "subsidy_rate": "自社独自の活動: 1/2以内 / 公的支援機関を活用した活動:  2万円未満: 実費全額補助、2万円以上3万円未満: 定額2万円、3万円以上: 2/3以内（上限10万円）",
 "use_purpose": "販路拡大・海外展開をしたい"
@@ -347,6 +363,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXk9MAH",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "【飯塚市】外国人材受入環境整備事業費補助金",
 "stamp": "2027-02-28T08:15:00.000Z",
 "subsidy_rate": "2/3以内",
 "use_purpose": "雇用・職場環境を改善したい"
@@ -355,6 +372,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXoBMAX",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 公務（他に分類されるものを除く） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "躍進的な事業推進のための設備投資支援事業",
 "stamp": "2027-03-31T14:59:00.000Z",
 "subsidy_rate": "ー（上記補助金上限額は、助成事業当時の上限額を指します）",
 "use_purpose": "新たな事業を行いたい / 事業を引き継ぎたい / 設備整備・IT導入をしたい"
@@ -363,6 +381,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXqMMAX",
 "industry": "建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 分類不能の産業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "深谷市起業家支援事業補助金",
 "stamp": "2027-03-31T14:45:00.000Z",
 "subsidy_rate": "対象経費の２分の１（千円未満切捨）",
 "use_purpose": "新たな事業を行いたい / 雇用・職場環境を改善したい / 設備整備・IT導入をしたい"
@@ -371,6 +390,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDY1GMAX",
 "industry": "卸売業、小売業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業",
+"institution_name": "【長野県茅野市】中小企業振興補助金（商業関係）",
 "stamp": "2027-03-31T14:59:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "新たな事業を行いたい / まちづくり・地域振興支援がほしい"
@@ -379,6 +399,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDY1QMAX",
 "industry": "情報通信業",
+"institution_name": "【長野県茅野市】ＩＴ関連企業誘致奨励金",
 "stamp": "2027-03-31T14:59:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "設備整備・IT導入をしたい"
@@ -387,6 +408,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDY1VMAX",
 "industry": "製造業 / 情報通信業",
+"institution_name": "【長野県茅野市】製造業等の労務環境改善・競争力強化に対する補助金",
 "stamp": "2027-02-28T14:59:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "人材育成を行いたい / 雇用・職場環境を改善したい / 設備整備・IT導入をしたい"
@@ -395,6 +417,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDY1fMAH",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "【長野県茅野市】新商品開発事業補助金",
 "stamp": "2027-03-31T14:59:00.000Z",
 "subsidy_rate": "補助対象経費の2分の1以内（1,000円未満の端数は切り捨て）",
 "use_purpose": "新たな事業を行いたい / 設備整備・IT導入をしたい"
@@ -403,6 +426,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDY1kMAH",
 "industry": "製造業 / 情報通信業 / 卸売業、小売業 / 宿泊業、飲食サービス業",
+"institution_name": "【長野県茅野市】受注及び販路開拓支援事業補助金",
 "stamp": "2027-03-17T14:59:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "販路拡大・海外展開をしたい"
@@ -411,6 +435,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDY1pMAH",
 "industry": "建設業 / 製造業 / 情報通信業 / 卸売業、小売業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業",
+"institution_name": "【長野県茅野市】中小企業の人材育成等に対する補助金",
 "stamp": "2027-03-31T14:59:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "人材育成を行いたい"
@@ -419,6 +444,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDY1uMAH",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "【長野県茅野市】インターンシップ等促進事業補助金",
 "stamp": "2027-03-31T14:59:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "人材育成を行いたい"
@@ -427,6 +453,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDY1zMAH",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "【長野県茅野市】雇用促進奨励金",
 "stamp": "2027-03-31T14:59:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "雇用・職場環境を改善したい"
@@ -435,6 +462,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDY24MAH",
 "industry": "卸売業、小売業 / 宿泊業、飲食サービス業",
+"institution_name": "【長野県茅野市】消費喚起イベント事業補助金",
 "stamp": "2029-03-31T14:59:00.000Z",
 "subsidy_rate": "補助対象経費の2分の1以内",
 "use_purpose": "販路拡大・海外展開をしたい / まちづくり・地域振興支援がほしい"
@@ -443,6 +471,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDY2OMAX",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "職場内障害者サポーター事業",
 "stamp": "2027-03-31T14:59:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "人材育成を行いたい / 雇用・職場環境を改善したい"
@@ -451,6 +480,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDY2TMAX",
 "industry": "不動産業、物品賃貸業",
+"institution_name": "既存住宅流通活性化緊急促進事業",
 "stamp": "2027-01-29T08:00:00.000Z",
 "subsidy_rate": "定額",
 "use_purpose": "新たな事業を行いたい"
@@ -459,6 +489,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDY5VMAX",
 "industry": "農業、林業",
+"institution_name": "農林水産物認証取得支援事業（森林認証取得支援事業）補助金",
 "stamp": "2027-02-26T08:00:00.000Z",
 "subsidy_rate": "1/２以内",
 "use_purpose": "販路拡大・海外展開をしたい"
@@ -467,6 +498,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDY6GMAX",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "川越市中小企業者等物価高騰対策経営改善支援金",
 "stamp": "2027-03-01T08:15:00.000Z",
 "subsidy_rate": "定額",
 "use_purpose": "新たな事業を行いたい / 雇用・職場環境を改善したい / 設備整備・IT導入をしたい"
@@ -475,6 +507,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDY6KMAX",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 公務（他に分類されるものを除く） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "実証実験補助金",
 "stamp": "2026-12-28T08:15:00.000Z",
 "subsidy_rate": "最大50万円／補助対象経費の3分の2",
 "use_purpose": "研究開発・実証事業を行いたい"
@@ -483,6 +516,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDY6cMAH",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "【長野県茅野市】特定創業者等支援奨励金",
 "stamp": "2027-03-31T14:59:00.000Z",
 "subsidy_rate": "定額支給（要件を満たした場合、一律10万円）",
 "use_purpose": "新たな事業を行いたい"
@@ -491,6 +525,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDY6dMAH",
 "industry": "建設業 / 製造業 / サービス業（他に分類されないもの）",
+"institution_name": "【長野県茅野市】特定創業者等支援奨励金",
 "stamp": "2027-03-31T14:59:00.000Z",
 "subsidy_rate": "定額支給（要件を満たした場合、一律10万円）",
 "use_purpose": "事業を引き継ぎたい"
@@ -499,6 +534,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDY72MAH",
 "industry": "運輸業、郵便業",
+"institution_name": "令和８年度東京港物流効率化等事業補助金",
 "stamp": "2027-03-30T15:00:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "イベント・事業運営支援がほしい"
@@ -507,6 +543,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDY7KMAX",
 "industry": "建設業",
+"institution_name": "住宅・建築物カーボンニュートラル総合推進事業",
 "stamp": "2026-12-31T14:59:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "設備整備・IT導入をしたい / エコ・SDGs活動支援がほしい"
@@ -515,6 +552,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDY9gMAH",
 "industry": "サービス業（他に分類されないもの） / 分類不能の産業",
+"institution_name": "省エネ型VOC排出削減設備導入促進事業",
 "stamp": "2027-03-31T08:00:00.000Z",
 "subsidy_rate": "補助対象経費の2/3（上限2,000万円/台）",
 "use_purpose": "設備整備・IT導入をしたい"
@@ -523,6 +561,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYCmMAP",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "【堺市】余剰電力等活用型太陽光発電設備整備事業（堺エネルギー地産地消プロジェクト推進事業補助金）",
 "stamp": "2027-02-26T08:00:00.000Z",
 "subsidy_rate": "太陽光発電設備の余剰率（総発電量に占める余剰電力量の割合）に応じて以下の通り。 • 余剰率 40%以上 70%未満：1/2 • 余剰率 30%以上 40%未満：1/3  • 余剰率 20%以上 30%未満：1/4",
 "use_purpose": "設備整備・IT導入をしたい / エコ・SDGs活動支援がほしい"
@@ -531,6 +570,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYCnMAP",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "【福岡市】グリーンビル促進事業",
 "stamp": "2027-03-31T14:59:00.000Z",
 "subsidy_rate": "対象経費の 2分の1 （屋内緑化や花壇整備などの「効果促進緑化」については、必須緑化にかかる費用の3分の1が上限となります。）",
 "use_purpose": "設備整備・IT導入をしたい / エコ・SDGs活動支援がほしい"
@@ -539,6 +579,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYCpMAP",
 "industry": "建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 分類不能の産業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "【深谷市】中小企業者経営革新計画策定奨励金",
 "stamp": "2027-03-31T14:45:00.000Z",
 "subsidy_rate": "定額",
 "use_purpose": "新たな事業を行いたい"
@@ -547,6 +588,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYCrMAP",
 "industry": "建設業 / 製造業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "地方創生支援利子補給金",
 "stamp": "2027-03-31T08:00:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "新たな事業を行いたい / 販路拡大・海外展開をしたい / 研究開発・実証事業を行いたい / 資金繰りを改善したい / 雇用・職場環境を改善したい / 安全・防災対策支援がほしい / まちづくり・地域振興支援がほしい / 設備整備・IT導入をしたい / エコ・SDGs活動支援がほしい / 教育・子育て・少子化支援がほしい"
@@ -555,6 +597,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYCsMAP",
 "industry": "医療、福祉",
+"institution_name": "東広島市小児科新規開業支援事業補助金",
 "stamp": "2029-03-31T14:59:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "資金繰りを改善したい / 設備整備・IT導入をしたい"
@@ -563,6 +606,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYSAMA5",
 "industry": "建設業 / 不動産業、物品賃貸業",
+"institution_name": "子育て支援型共同住宅推進事業",
 "stamp": "2027-02-26T08:00:00.000Z",
 "subsidy_rate": "補助上限額（125万円／戸＋625万円／棟）と、補助対象経費の1/10のうち小さい額",
 "use_purpose": "教育・子育て・少子化支援がほしい"
@@ -571,38 +615,25 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYSFMA5",
 "industry": "建設業 / 不動産業、物品賃貸業",
+"institution_name": "子育て支援型共同住宅推進事業",
 "stamp": "2027-02-26T08:00:00.000Z",
 "subsidy_rate": "補助上限額（安全安心確保：120万円／戸、交流施設：600万円／棟）と、補助対象経費の1/3のうち小さい額",
 "use_purpose": "教育・子育て・少子化支援がほしい"
-},
-"a0WJ200000CDYSKMA5": {
-"first": "2026-12-28",
-"front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYSKMA5",
-"industry": "公務（他に分類されるものを除く）",
-"stamp": "2027-03-31T14:59:00.000Z",
-"subsidy_rate": "補助対象経費の3/4以下",
-"use_purpose": "安全・防災対策支援がほしい"
 },
 "a0WJ200000CDYSPMA5": {
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYSPMA5",
 "industry": "建設業 / 不動産業、物品賃貸業",
+"institution_name": "子育て支援型共同住宅推進事業",
 "stamp": "2027-01-29T08:00:00.000Z",
 "subsidy_rate": "補助上限額（50万円／棟）と、補助対象経費×子育て入居率×1/3のうち小さい額",
 "use_purpose": "教育・子育て・少子化支援がほしい"
-},
-"a0WJ200000CDYSUMA5": {
-"first": "2026-12-28",
-"front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYSUMA5",
-"industry": "公務（他に分類されるものを除く）",
-"stamp": "2027-03-31T14:59:00.000Z",
-"subsidy_rate": "補助対象経費の3/4以下",
-"use_purpose": "安全・防災対策支援がほしい"
 },
 "a0WJ200000CDYTvMAP": {
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYTvMAP",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "久留米市キッチンカー導入事業費補助金（令和８年度）",
 "stamp": "2026-12-28T08:15:00.000Z",
 "subsidy_rate": "1/2",
 "use_purpose": "新たな事業を行いたい / 販路拡大・海外展開をしたい"
@@ -611,6 +642,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYUPMA5",
 "industry": "分類不能の産業 / 金融業、保険業",
+"institution_name": "フィンテック企業に対する海外進出支援事業",
 "stamp": "2026-12-28T14:45:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "新たな事業を行いたい / 販路拡大・海外展開をしたい"
@@ -619,6 +651,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYUQMA5",
 "industry": "分類不能の産業 / 金融業、保険業",
+"institution_name": "フィンテック企業に対する海外進出支援事業",
 "stamp": "2026-12-28T14:45:00.000Z",
 "subsidy_rate": "1/2",
 "use_purpose": "新たな事業を行いたい / 販路拡大・海外展開をしたい"
@@ -627,6 +660,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYUTMA5",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "さいたま市電気自動車等普及促進対策補助金",
 "stamp": "2027-03-19T08:15:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "設備整備・IT導入をしたい / エコ・SDGs活動支援がほしい"
@@ -635,6 +669,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYUUMA5",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "さいたま市重点対策加速化事業補助金",
 "stamp": "2027-02-01T08:15:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "設備整備・IT導入をしたい / エコ・SDGs活動支援がほしい"
@@ -643,6 +678,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYUVMA5",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "さいたま市創エネ・蓄エネ設備導入補助金",
 "stamp": "2027-03-01T08:15:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "設備整備・IT導入をしたい / エコ・SDGs活動支援がほしい"
@@ -651,6 +687,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYUWMA5",
 "industry": "建設業 / 製造業 / サービス業（他に分類されないもの） / 運輸業、郵便業 / 卸売業、小売業 / 宿泊業、飲食サービス業 / 医療、福祉",
+"institution_name": "さいたま市商用車の電動化等普及促進補助金",
 "stamp": "2027-03-19T08:15:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "設備整備・IT導入をしたい / エコ・SDGs活動支援がほしい"
@@ -659,6 +696,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYUkMAP",
 "industry": "生活関連サービス業、娯楽業",
+"institution_name": "乗降用リフト装置付バス利用支援補助金",
 "stamp": "2027-02-05T14:59:00.000Z",
 "subsidy_rate": "１台当たりの通常のバスの貸切バス料金と乗降用リフト装置付バスの貸切バス料金の差額代金（１千円未満の端数は切り捨て）又は５０，０００円のいずれか低い額",
 "use_purpose": "まちづくり・地域振興支援がほしい"
@@ -667,6 +705,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYVzMAP",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 分類不能の産業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "岡崎市中小企業事業資金保証料補助金",
 "stamp": "2027-03-31T14:59:00.000Z",
 "subsidy_rate": "マル岡通常・マル岡経営改善は当該融資に係る保証料の45%、マル岡災害は保証料の90%、振・振小は保証料の35%",
 "use_purpose": "資金繰りを改善したい"
@@ -675,6 +714,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYW0MAP",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "岡崎市創業資金保証料補助金",
 "stamp": "2027-03-31T14:59:00.000Z",
 "subsidy_rate": "当該融資に係る保証料の45％の額",
 "use_purpose": "資金繰りを改善したい"
@@ -683,6 +723,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYW1MAP",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "岡崎市創業資金利子補給補助金",
 "stamp": "2027-03-31T14:59:00.000Z",
 "subsidy_rate": "遅滞なく返済した2回目から7回目の利子の45％ 。 （※車検証の交付が2回目の利子支払日以降となる場合は、交付日以後の初回支払を含め連続する6回分 ） ただし、岡崎市多様な働き方推進事業者認証制度 「ウィズ認証」を取得している場合は 60％に優遇されます。",
 "use_purpose": "資金繰りを改善したい"
@@ -691,6 +732,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYW2MAP",
 "industry": "製造業",
+"institution_name": "岡崎ものづくり支援補助金",
 "stamp": "2027-01-31T14:59:00.000Z",
 "subsidy_rate": "補助対象経費の1/2以内（予算の範囲内であれば、補助限度額に達するまで何回でも申請可能）",
 "use_purpose": "研究開発・実証事業を行いたい"
@@ -699,6 +741,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYW3MAP",
 "industry": "製造業",
+"institution_name": "岡崎ものづくり支援補助金",
 "stamp": "2027-01-31T14:59:00.000Z",
 "subsidy_rate": "補助対象経費の1/2以内（予算の範囲内であれば、補助限度額に達するまで何回でも申請可能です）",
 "use_purpose": "研究開発・実証事業を行いたい"
@@ -707,6 +750,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYW4MAP",
 "industry": "製造業",
+"institution_name": "岡崎ものづくり支援補助金",
 "stamp": "2027-03-31T14:59:00.000Z",
 "subsidy_rate": "補助対象経費の1/2以内（予算の範囲内であれば補助限度額に達するまで何回でも申請可能）",
 "use_purpose": "販路拡大・海外展開をしたい"
@@ -715,6 +759,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYW5MAP",
 "industry": "製造業",
+"institution_name": "岡崎ものづくり支援補助金",
 "stamp": "2027-01-31T14:59:00.000Z",
 "subsidy_rate": "補助対象経費の1/2以内（予算の範囲内であれば、補助限度額に達するまで何回でも申請可能）",
 "use_purpose": "新たな事業を行いたい"
@@ -723,6 +768,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYW6MAP",
 "industry": "製造業",
+"institution_name": "岡崎ものづくり支援補助金",
 "stamp": "2027-01-31T14:59:00.000Z",
 "subsidy_rate": "補助対象経費の1/2以内（予算の範囲内であれば、補助限度額に達するまで何回でも申請可能）",
 "use_purpose": "新たな事業を行いたい"
@@ -731,6 +777,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYW7MAP",
 "industry": "製造業",
+"institution_name": "岡崎ものづくり支援補助金",
 "stamp": "2027-01-31T14:59:00.000Z",
 "subsidy_rate": "補助対象経費の1/2以内（予算の範囲内であれば、補助限度額に達するまで何回でも申請可能）",
 "use_purpose": "新たな事業を行いたい"
@@ -739,6 +786,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYW8MAP",
 "industry": "製造業 / 運輸業、郵便業 / 卸売業、小売業",
+"institution_name": "岡崎市工場等（倉庫等）建設奨励金",
 "stamp": "2027-03-31T14:59:00.000Z",
 "subsidy_rate": "新工場等に係る事業所税資産割相当額、および固定資産税相当額を交付",
 "use_purpose": "設備整備・IT導入をしたい"
@@ -747,6 +795,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYW9MAP",
 "industry": "製造業",
+"institution_name": "岡崎市企業再投資促進奨励金（県連携）",
 "stamp": "2027-03-31T14:59:00.000Z",
 "subsidy_rate": "固定資産取得費用の8～10％（※土地の固定資産取得費用は含まれません）",
 "use_purpose": "設備整備・IT導入をしたい"
@@ -755,6 +804,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYWAMA5",
 "industry": "製造業",
+"institution_name": "岡崎市消費者向け製品製造工場等建設奨励金",
 "stamp": "2027-03-31T14:59:00.000Z",
 "subsidy_rate": "固定資産取得費用の10％～40％分",
 "use_purpose": "設備整備・IT導入をしたい"
@@ -763,6 +813,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYWBMA5",
 "industry": "製造業",
+"institution_name": "岡崎市高度先端産業立地奨励金（県連携）",
 "stamp": "2027-03-31T14:59:00.000Z",
 "subsidy_rate": "固定資産取得費用の8％～15％分（※土地の固定資産取得費用は除く）",
 "use_purpose": "研究開発・実証事業を行いたい / 設備整備・IT導入をしたい"
@@ -771,6 +822,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYZ7MAP",
 "industry": "建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 分類不能の産業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "久留米市中小企業先端設備等導入支援補助金（令和8年度）",
 "stamp": "2026-12-28T15:00:00.000Z",
 "subsidy_rate": "1/2",
 "use_purpose": "安全・防災対策支援がほしい"
@@ -779,6 +831,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYa0MAH",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 公務（他に分類されるものを除く） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "令和８年度サテライトオフィス勤務導入奨励金",
 "stamp": "2027-02-26T14:59:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "新たな事業を行いたい"
@@ -787,6 +840,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYa5MAH",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 公務（他に分類されるものを除く） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "令和８年度ワーケーション勤務導入奨励金",
 "stamp": "2027-02-26T14:59:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "新たな事業を行いたい"
@@ -795,6 +849,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYaAMAX",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 公務（他に分類されるものを除く） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "令和８年度テレワーク定着強化奨励金",
 "stamp": "2027-02-26T14:59:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "新たな事業を行いたい"
@@ -803,6 +858,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYefMAH",
 "industry": "宿泊業、飲食サービス業",
+"institution_name": "観光関連事業者デジタルシフト応援事業",
 "stamp": "2027-03-31T08:00:00.000Z",
 "subsidy_rate": "2/3",
 "use_purpose": "設備整備・IT導入をしたい"
@@ -811,6 +867,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYffMAH",
 "industry": "建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "【東海市】小規模企業等振興資金等信用保証料補助金",
 "stamp": "2027-03-31T07:00:00.000Z",
 "subsidy_rate": "通常資金: 60% /小口資金: 80% /セーフティネット: 100% / 創業等支援資金: 100%",
 "use_purpose": "資金繰りを改善したい"
@@ -819,6 +876,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYfwMAH",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 公務（他に分類されるものを除く） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "古賀市温室効果ガス排出量可視化システム導入費補助金",
 "stamp": "2027-03-31T08:00:00.000Z",
 "subsidy_rate": "補助対象経費の2分の1",
 "use_purpose": "設備整備・IT導入をしたい / エコ・SDGs活動支援がほしい"
@@ -827,6 +885,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYimMAH",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 公務（他に分類されるものを除く） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "ものづくり補助金",
 "stamp": "2027-06-30T08:00:00.000Z",
 "subsidy_rate": "1/2 もしくは 2/3",
 "use_purpose": "設備整備・IT導入をしたい"
@@ -835,6 +894,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYiwMAH",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "プラスチック資源・金属資源等のバリューチェーン脱炭素化 のための高度化設備導入等促進事業",
 "stamp": "2027-02-15T03:00:00.000Z",
 "subsidy_rate": "中小企業基本法で定める中小企業1／2、大企業等1／3、（詳細は公募要領に記載。）",
 "use_purpose": "新たな事業を行いたい / 設備整備・IT導入をしたい"
@@ -843,6 +903,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYjRMAX",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "プラスチック資源・金属資源等のバリューチェーン脱炭素化 のための高度化設備導入等促進事業",
 "stamp": "2027-02-15T03:00:00.000Z",
 "subsidy_rate": "中小企業基本法で定める中小企業1／2、大企業等1／3、（詳細は公募要領に記載。）",
 "use_purpose": "新たな事業を行いたい / 設備整備・IT導入をしたい"
@@ -851,6 +912,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYk0MAH",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "プラスチック資源・金属資源等のバリューチェーン脱炭素化 のための高度化設備導入等促進事業",
 "stamp": "2027-02-15T03:00:00.000Z",
 "subsidy_rate": "中小企業基本法で定める中小企業1／2、大企業等1／3、（詳細は公募要領に記載。）",
 "use_purpose": "新たな事業を行いたい / 設備整備・IT導入をしたい"
@@ -859,6 +921,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYk5MAH",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "令和8年度「年収の壁突破」総合対策促進奨励金",
 "stamp": "2027-04-30T03:00:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "雇用・職場環境を改善したい"
@@ -867,6 +930,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYkCMAX",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "プラスチック資源・金属資源等のバリューチェーン脱炭素化 のための高度化設備導入等促進事業",
 "stamp": "2027-02-15T03:00:00.000Z",
 "subsidy_rate": "中小企業基本法で定める中小企業1／2、大企業等1／3、（詳細は公募要領に記載。）",
 "use_purpose": "新たな事業を行いたい / 設備整備・IT導入をしたい"
@@ -875,6 +939,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYkHMAX",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "プラスチック資源・金属資源等のバリューチェーン脱炭素化 のための高度化設備導入等促進事業",
 "stamp": "2027-02-15T03:00:00.000Z",
 "subsidy_rate": "中小企業基本法で定める中小企業1／2、大企業等1／3、（詳細は公募要領に記載。）",
 "use_purpose": "新たな事業を行いたい / 設備整備・IT導入をしたい"
@@ -883,6 +948,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYnpMAH",
 "industry": "運輸業、郵便業",
+"institution_name": "バス事業者人材開発支援奨励金",
 "stamp": "2027-03-31T14:59:00.000Z",
 "subsidy_rate": "対象労働者1人につき30万円（年度内に上限５人）、特別加算（年度内に上限2つ。同一取組の複数回申請不可）",
 "use_purpose": "人材育成を行いたい / 雇用・職場環境を改善したい"
@@ -891,6 +957,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYq2MAH",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 公務（他に分類されるものを除く） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "高度安全機械等導入支援補助金",
 "stamp": "2027-01-28T08:00:00.000Z",
 "subsidy_rate": "１台当たり500,000～1,000,000円",
 "use_purpose": "資金繰りを改善したい / 雇用・職場環境を改善したい / 安全・防災対策支援がほしい / 設備整備・IT導入をしたい"
@@ -899,6 +966,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYsSMAX",
 "industry": "建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 分類不能の産業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "【三重県鈴鹿市】創業促進補助金",
 "stamp": "2027-03-31T14:59:00.000Z",
 "subsidy_rate": "2分の1（1,000円未満切捨て）",
 "use_purpose": "新たな事業を行いたい"
@@ -907,6 +975,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYvPMAX",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "【和泉市】再エネ・省エネ機器設置促進事業補助金",
 "stamp": "2027-02-01T08:15:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "設備整備・IT導入をしたい / エコ・SDGs活動支援がほしい"
@@ -915,6 +984,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYvRMAX",
 "industry": "電気・ガス・熱供給・水道業 / 情報通信業 / サービス業（他に分類されないもの） / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 学術研究、専門・技術サービス業 / 教育、学習支援業",
+"institution_name": "岸和田市オフィス誘致補助金",
 "stamp": "2027-03-31T08:00:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "資金繰りを改善したい / 雇用・職場環境を改善したい / 設備整備・IT導入をしたい"
@@ -923,6 +993,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYvXMAX",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 公務（他に分類されるものを除く） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "多摩市ふるさと納税を活用した資金調達支援事業補助金",
 "stamp": "2027-03-31T08:00:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "新たな事業を行いたい / イベント・事業運営支援がほしい / 研究開発・実証事業を行いたい / まちづくり・地域振興支援がほしい"
@@ -931,6 +1002,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYyhMAH",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 公務（他に分類されるものを除く） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "テレワークトータルサポート",
 "stamp": "2027-02-05T14:59:00.000Z",
 "subsidy_rate": "2/3又は1/2",
 "use_purpose": "雇用・職場環境を改善したい"
@@ -939,6 +1011,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDZ2OMAX",
 "industry": "建設業",
+"institution_name": "住宅・建築物カーボンニュートラル総合推進事業",
 "stamp": "2026-12-31T14:59:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "設備整備・IT導入をしたい / エコ・SDGs活動支援がほしい"
@@ -947,6 +1020,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDZDCMA5",
 "industry": "運輸業、郵便業 / 金融業、保険業",
+"institution_name": "二酸化炭素排出抑制対策事業費等補助金 環境配慮型先進トラック・バス導入加速事業",
 "stamp": "2027-01-29T14:59:00.000Z",
 "subsidy_rate": "公募要領を参照",
 "use_purpose": "エコ・SDGs活動支援がほしい"
@@ -955,6 +1029,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDZz2MAH",
 "industry": "製造業 / 情報通信業 / 運輸業、郵便業 / 卸売業、小売業 / 学術研究、専門・技術サービス業 / 医療、福祉",
+"institution_name": "大府市産業立地の奨励措置",
 "stamp": "2027-03-31T08:00:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "新たな事業を行いたい / まちづくり・地域振興支援がほしい / 設備整備・IT導入をしたい / エコ・SDGs活動支援がほしい"
@@ -963,6 +1038,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDZz6MAH",
 "industry": "製造業",
+"institution_name": "大府市カーボンニュートラル推進生産設備導入支援補助金",
 "stamp": "2027-03-31T08:00:00.000Z",
 "subsidy_rate": "3分の1以内",
 "use_purpose": "設備整備・IT導入をしたい / エコ・SDGs活動支援がほしい"
@@ -971,6 +1047,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDa1RMAT",
 "industry": "医療、福祉",
+"institution_name": "都型放課後等デイサービス事業",
 "stamp": "2027-01-28T15:00:00.000Z",
 "subsidy_rate": "10/10",
 "use_purpose": "新たな事業を行いたい"
@@ -979,6 +1056,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDa42MAD",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業",
+"institution_name": "令和８年度金融機関と連携したサステナビリティ経営促進事業",
 "stamp": "2027-03-01T14:59:00.000Z",
 "subsidy_rate": "補助対象と認められる経費の合計額の１／２ ※千円未満の端数は切り捨て",
 "use_purpose": "エコ・SDGs活動支援がほしい"
@@ -987,6 +1065,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDa6IMAT",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "令和8年度介護休業取得応援奨励金",
 "stamp": "2027-03-31T14:59:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "雇用・職場環境を改善したい"
@@ -995,6 +1074,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDaTDMA1",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 公務（他に分類されるものを除く） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "令和８年度　女性の活躍推進に向けた職場環境改善奨励金",
 "stamp": "2026-12-31T14:59:00.000Z",
 "subsidy_rate": "※【取組１】A・B・C・D の取組：各 30 万円（加算要件 E の取組：10 万円、F の取組：1 人あたり 10 万円（最大 5 人まで））",
 "use_purpose": "新たな事業を行いたい / 人材育成を行いたい / 雇用・職場環境を改善したい"
@@ -1003,6 +1083,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDaTEMA1",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 公務（他に分類されるものを除く） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "令和８年度　女性の活躍推進に向けた職場環境改善奨励金",
 "stamp": "2027-01-14T14:59:00.000Z",
 "subsidy_rate": "※【取組１】A・B・C・D の取組：各 30 万円（加算要件 E の取組：10 万円、F の取組：1 人あたり 10 万円（最大 5 人まで））",
 "use_purpose": "新たな事業を行いたい / 人材育成を行いたい / 雇用・職場環境を改善したい"
@@ -1011,6 +1092,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDaTFMA1",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 公務（他に分類されるものを除く） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "令和８年度　女性活躍情報公開促進奨励金",
 "stamp": "2026-12-31T14:59:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "新たな事業を行いたい / 人材育成を行いたい / 雇用・職場環境を改善したい"
@@ -1019,6 +1101,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDaTGMA1",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 公務（他に分類されるものを除く） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "令和８年度　女性活躍情報公開促進奨励金",
 "stamp": "2027-01-14T14:59:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "新たな事業を行いたい / 人材育成を行いたい / 雇用・職場環境を改善したい"
@@ -1027,6 +1110,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDaTOMA1",
 "industry": "医療、福祉",
+"institution_name": "地域医療確保に係る緊急・臨時支援事業支援金",
 "stamp": "2027-05-31T15:00:00.000Z",
 "subsidy_rate": "ー",
 "use_purpose": "資金繰りを改善したい"
@@ -1035,6 +1119,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDacWMAT",
 "industry": "建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / サービス業（他に分類されないもの） / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 不動産業、物品賃貸業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 医療、福祉",
+"institution_name": "原子力発電施設等の周辺地域における大規模開発地区への企業立地促進事業費補助金",
 "stamp": "2027-03-31T14:59:00.000Z",
 "subsidy_rate": "2500円/㎡",
 "use_purpose": "新たな事業を行いたい"
@@ -1043,6 +1128,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDap3MAD",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 公務（他に分類されるものを除く） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "令和8年度　育児・介護との両立のためのテレワーク活用促進奨励事業",
 "stamp": "2027-02-26T14:59:00.000Z",
 "subsidy_rate": "定額",
 "use_purpose": "雇用・職場環境を改善したい"
@@ -1051,6 +1137,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDb86MAD",
 "industry": "製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 運輸業、郵便業 / 卸売業、小売業 / 学術研究、専門・技術サービス業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "企業立地優遇制度（今治市企業立地促進条例）",
 "stamp": "2027-03-31T14:59:00.000Z",
 "subsidy_rate": "立地に際し新たに取得した固定資産に係る固定資産税の収納額に相当する額  ※交付期間：基準年度を含め3年間",
 "use_purpose": "設備整備・IT導入をしたい"
@@ -1059,6 +1146,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDb87MAD",
 "industry": "情報通信業 / 学術研究、専門・技術サービス業",
+"institution_name": "企業立地優遇制度（今治市企業立地促進条例）",
 "stamp": "2027-03-31T14:59:00.000Z",
 "subsidy_rate": "賃貸オフィス等の月額賃借料の3分の2",
 "use_purpose": "資金繰りを改善したい / 設備整備・IT導入をしたい"
@@ -1067,6 +1155,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDb88MAD",
 "industry": "情報通信業 / 学術研究、専門・技術サービス業",
+"institution_name": "企業立地優遇制度（今治市企業立地促進条例）",
 "stamp": "2027-03-31T14:59:00.000Z",
 "subsidy_rate": "事業所開設に要した費用の合計額（操業開始日までに要した費用に限る）",
 "use_purpose": "資金繰りを改善したい / 設備整備・IT導入をしたい"
@@ -1075,6 +1164,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDb89MAD",
 "industry": "製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 卸売業、小売業 / 学術研究、専門・技術サービス業 / 医療、福祉",
+"institution_name": "企業立地優遇制度（今治市企業立地促進条例）",
 "stamp": "2027-03-31T14:59:00.000Z",
 "subsidy_rate": "・企業立地促進奨励金に該当する企業：新規雇用従業員1人につき50万円  ・賃貸借型企業立地奨励金に該当する企業：新規雇用従業員1人につき30万円",
 "use_purpose": "資金繰りを改善したい"
@@ -1083,6 +1173,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDb8AMAT",
 "industry": "製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 卸売業、小売業 / 学術研究、専門・技術サービス業 / 医療、福祉",
+"institution_name": "企業立地優遇制度（今治市企業立地促進条例）",
 "stamp": "2027-03-31T14:59:00.000Z",
 "subsidy_rate": "固定資産税の収納額に相当する額  ※交付期間は、設備更新の完了の日が属する年の翌年度（基準年度）を含めて3年間です 。",
 "use_purpose": "資金繰りを改善したい / 設備整備・IT導入をしたい"
@@ -1091,6 +1182,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDb8BMAT",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "企業立地優遇制度（今治市企業立地促進条例）",
 "stamp": "2027-03-31T14:59:00.000Z",
 "subsidy_rate": "用地の取得価格の10/100以内の額",
 "use_purpose": "設備整備・IT導入をしたい"
@@ -1099,6 +1191,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDb8CMAT",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "企業立地優遇制度（今治市企業立地促進条例）",
 "stamp": "2027-03-31T14:59:00.000Z",
 "subsidy_rate": "取得した用地の面積に応じて、以下の区分で計算された金額が交付されます 。 (1) 3haまでの部分：用地の取得価格の10/100以内の額  (2) 3haを超え5haまでの部分：用地の取得価格の20/100以内の額  (3) 5haを超える部分：用地の取得価格の30/100以内の額",
 "use_purpose": "設備整備・IT導入をしたい"
@@ -1107,6 +1200,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDbHxMAL",
 "industry": "医療、福祉",
+"institution_name": "医療機関等におけるマイナンバーカード利活用推進事業",
 "stamp": "2027-03-31T14:59:00.000Z",
 "subsidy_rate": "1/4",
 "use_purpose": "設備整備・IT導入をしたい"
@@ -1115,6 +1209,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDbPLMA1",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "久留米市中小企業先端設備等導入支援補助金（令和8年度）",
 "stamp": "2026-12-28T08:00:00.000Z",
 "subsidy_rate": "1/2",
 "use_purpose": "設備整備・IT導入をしたい"
@@ -1123,6 +1218,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDbYxMAL",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 公務（他に分類されるものを除く） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "令和８年度　女性活躍情報公開促進奨励金",
 "stamp": "2026-12-31T14:59:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "新たな事業を行いたい / 人材育成を行いたい / 雇用・職場環境を改善したい"
@@ -1131,6 +1227,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDbYyMAL",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 公務（他に分類されるものを除く） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "令和８年度　女性の活躍推進に向けた職場環境改善奨励金",
 "stamp": "2027-02-28T14:59:00.000Z",
 "subsidy_rate": "※【取組１】A・B・C・D の取組：各 30 万円（加算要件 E の取組：10 万円、F の取組：1 人あたり 10 万円（最大 5 人まで））",
 "use_purpose": "新たな事業を行いたい / 人材育成を行いたい / 雇用・職場環境を改善したい"
@@ -1139,6 +1236,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDbosMAD",
 "industry": "医療、福祉",
+"institution_name": "地域医療確保に係る緊急・臨時支援事業支援金",
 "stamp": "2027-05-31T15:00:00.000Z",
 "subsidy_rate": "ー",
 "use_purpose": "資金繰りを改善したい"
@@ -1147,6 +1245,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDbpCMAT",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "久留米市小規模事業者デジタル化支援補助金（令和８年度）",
 "stamp": "2026-12-28T08:15:00.000Z",
 "subsidy_rate": "1/2",
 "use_purpose": "設備整備・IT導入をしたい"
@@ -1155,6 +1254,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDbyyMAD",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "小樽市省エネルギー診断補助金",
 "stamp": "2027-02-26T08:00:00.000Z",
 "subsidy_rate": "全額（10/10）※省エネ診断機関に支払った診断料全額（消費税等を除く）が対象です",
 "use_purpose": "エコ・SDGs活動支援がほしい"
@@ -1163,6 +1263,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDbyzMAD",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "橿原市業務改善支援補助金",
 "stamp": "2027-03-12T08:15:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "雇用・職場環境を改善したい / 設備整備・IT導入をしたい"
@@ -1171,6 +1272,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDbz0MAD",
 "industry": "卸売業、小売業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "橿原市起業等スタートアップ補助金",
 "stamp": "2027-03-31T08:15:00.000Z",
 "subsidy_rate": "2分の1（1,000円未満の端数は切り捨て）",
 "use_purpose": "新たな事業を行いたい"
@@ -1179,6 +1281,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDc0YMAT",
 "industry": "電気・ガス・熱供給・水道業",
+"institution_name": "令和８年度都市ガス分野の災害対応・レジリエンス強化にかかる支援事業費補助金",
 "stamp": "2027-02-26T14:59:00.000Z",
 "subsidy_rate": "【ガバナ遠隔監視システム】１／２（補助額上限、補助率の詳細は公募説明会資料を参照ください）",
 "use_purpose": "災害（自然災害、感染症等）支援がほしい / 安全・防災対策支援がほしい"
@@ -1187,6 +1290,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDd5XMAT",
 "industry": "学術研究、専門・技術サービス業",
+"institution_name": "令和８年度SDGsファイナンスに係る補助金",
 "stamp": "2027-03-19T11:00:00.000Z",
 "subsidy_rate": "補助対象と認められる経費の合計額の２／１０（ただし、補助事業の対象となるグリーンボンド等が個人投資家向けに発行される場合は、7／１０） ※千円未満の端数は切り捨て",
 "use_purpose": "イベント・事業運営支援がほしい"
@@ -1195,6 +1299,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDd9wMAD",
 "industry": "学術研究、専門・技術サービス業",
+"institution_name": "令和８年度SDGsファイナンスに係る補助金",
 "stamp": "2027-03-19T11:00:00.000Z",
 "subsidy_rate": "補助対象と認められる経費の合計額の７／１０※千円未満の端数は切り捨て",
 "use_purpose": "イベント・事業運営支援がほしい"
@@ -1203,6 +1308,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDd9xMAD",
 "industry": "学術研究、専門・技術サービス業",
+"institution_name": "令和８年度SDGsファイナンスに係る補助金",
 "stamp": "2027-03-19T11:00:00.000Z",
 "subsidy_rate": "補助対象と認められる経費の合計額の１／１０（ただし、補助事業の対象となるトランジションボンド等が個人向けに発行される場合は、７／１０） ※千円未満の端数は切り捨て",
 "use_purpose": "イベント・事業運営支援がほしい"
@@ -1211,6 +1317,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdA6MAL",
 "industry": "学術研究、専門・技術サービス業",
+"institution_name": "令和８年度SDGsファイナンスに係る補助金",
 "stamp": "2027-03-19T11:00:00.000Z",
 "subsidy_rate": "補助対象と認められる経費の合計額の６／１０（ただし、補助事業の対象となるソーシャルボンドが個人向けに発行される場合は、１０／１０） ※千円未満の端数は切り捨て",
 "use_purpose": "イベント・事業運営支援がほしい"
@@ -1219,6 +1326,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdABMA1",
 "industry": "学術研究、専門・技術サービス業",
+"institution_name": "令和８年度SDGsファイナンスに係る補助金",
 "stamp": "2027-03-19T11:00:00.000Z",
 "subsidy_rate": "補助対象と認められる経費の合計額の１／２ ※千円未満の端数は切り捨て",
 "use_purpose": "イベント・事業運営支援がほしい"
@@ -1227,6 +1335,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdL9MAL",
 "industry": "医療、福祉",
+"institution_name": "0101475 医学技術振興事業",
 "stamp": "2027-05-31T10:00:00.000Z",
 "subsidy_rate": "２分の１",
 "use_purpose": "新たな事業を行いたい"
@@ -1235,6 +1344,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdMCMA1",
 "industry": "複合サービス事業 / サービス業（他に分類されないもの） / 卸売業、小売業 / 宿泊業、飲食サービス業",
+"institution_name": "自立・帰還支援雇用創出企業立地補助金",
 "stamp": "2027-02-19T08:00:00.000Z",
 "subsidy_rate": "詳細は公募要領をご確認ください。",
 "use_purpose": "新たな事業を行いたい"
@@ -1243,6 +1353,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdNtMAL",
 "industry": "医療、福祉",
+"institution_name": "障害者施設等物価高騰緊急対策事業",
 "stamp": "2027-01-31T14:59:00.000Z",
 "subsidy_rate": "補助対象経費と補助基準額を比べて少ない方に10/10を乗じる",
 "use_purpose": "資金繰りを改善したい"
@@ -1251,6 +1362,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdPBMA1",
 "industry": "製造業 / 公務（他に分類されるものを除く） / 運輸業、郵便業 / 金融業、保険業",
+"institution_name": "令和８年度ハイブリッド連節バス導入支援事業",
 "stamp": "2027-01-29T09:00:00.000Z",
 "subsidy_rate": "補助対象となるハイブリッド及び天然ガス自動車と同クラスの標準的燃費基準自動車との価格の差額の２分の1",
 "use_purpose": "まちづくり・地域振興支援がほしい / 設備整備・IT導入をしたい / エコ・SDGs活動支援がほしい"
@@ -1259,6 +1371,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDddUMAT",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "松戸市事業用省エネルギー設備等導入促進事業費補助金",
 "stamp": "2027-02-26T08:00:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "設備整備・IT導入をしたい / エコ・SDGs活動支援がほしい"
@@ -1267,6 +1380,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdemMAD",
 "industry": "医療、福祉",
+"institution_name": "東京都介護老人保健施設等整備資金利子補給事業",
 "stamp": "2027-02-26T14:59:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "資金繰りを改善したい"
@@ -1275,6 +1389,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdm6MAD",
 "industry": "製造業 / 運輸業、郵便業 / 卸売業、小売業",
+"institution_name": "松山港利用促進インセンティブ補助金",
 "stamp": "2027-02-28T14:59:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "販路拡大・海外展開をしたい / 資金繰りを改善したい"
@@ -1283,6 +1398,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdtHMAT",
 "industry": "建設業 / 製造業 / 情報通信業 / サービス業（他に分類されないもの） / 運輸業、郵便業 / 卸売業、小売業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業",
+"institution_name": "がんばろう赤磐中小企業省エネ設備更新支援補助金",
 "stamp": "2027-03-31T08:00:00.000Z",
 "subsidy_rate": "補助率2/3、法人上限200万円、個人事業主上限50万円",
 "use_purpose": "設備整備・IT導入をしたい / エコ・SDGs活動支援がほしい"
@@ -1291,6 +1407,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdtMMAT",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 公務（他に分類されるものを除く） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "ものづくり補助金",
 "stamp": "2028-03-31T08:00:00.000Z",
 "subsidy_rate": "1/2 もしくは 2/3",
 "use_purpose": "設備整備・IT導入をしたい"
@@ -1299,6 +1416,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDe4iMAD",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "中小企業の外国人従業員に対する研修等支援助成金",
 "stamp": "2027-01-14T14:59:00.000Z",
 "subsidy_rate": "1/2",
 "use_purpose": "人材育成を行いたい"
@@ -1307,6 +1425,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDe4nMAD",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "中小企業の外国人従業員に対する研修等支援助成金",
 "stamp": "2027-01-14T14:59:00.000Z",
 "subsidy_rate": "10/10",
 "use_purpose": "人材育成を行いたい"
@@ -1315,6 +1434,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDeC1MAL",
 "industry": "学術研究、専門・技術サービス業",
+"institution_name": "P23021_ディープテック・スタートアップ支援基金／国際共同研究開発",
 "stamp": "2027-01-20T03:00:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "研究開発・実証事業を行いたい"
@@ -1323,6 +1443,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDeRiMAL",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 公務（他に分類されるものを除く） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "受動喫煙防止対策助成金",
 "stamp": "2027-01-31T14:59:00.000Z",
 "subsidy_rate": "３分の２（主たる業種の産業分類が飲食店以外は２分の１）",
 "use_purpose": "設備整備・IT導入をしたい"
@@ -1331,6 +1452,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDeTAMA1",
 "industry": "製造業 / サービス業（他に分類されないもの） / 学術研究、専門・技術サービス業",
+"institution_name": "【福岡県小郡市】企業立地優遇制度",
 "stamp": "2027-03-31T08:00:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "新たな事業を行いたい / 研究開発・実証事業を行いたい / 雇用・職場環境を改善したい / 設備整備・IT導入をしたい"
@@ -1339,6 +1461,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDeTtMAL",
 "industry": "医療、福祉",
+"institution_name": "東京都救命救急センター施設整備等補助事業（運営費）",
 "stamp": "2042-05-06T15:00:00.000Z",
 "subsidy_rate": "交付要綱等を参照とする",
 "use_purpose": "イベント・事業運営支援がほしい"
@@ -1347,6 +1470,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDeYjMAL",
 "industry": "医療、福祉",
+"institution_name": "【令和8年度】高齢者受入体制確保事業",
 "stamp": "2028-03-31T14:59:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "資金繰りを改善したい"
@@ -1355,6 +1479,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003Bf7lUAC",
 "industry": "医療、福祉",
+"institution_name": "東京都介護・障害福祉サービス等事業所における育業・介護休業等両立支援事業費補助金",
 "stamp": "2027-02-15T14:59:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "雇用・職場環境を改善したい"
@@ -1363,6 +1488,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003CWvFUAW",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 公務（他に分類されるものを除く） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "燃料電池フォークリフト実装支援事業助成金",
 "stamp": "2027-03-31T08:00:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "設備整備・IT導入をしたい"
@@ -1371,6 +1497,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003MWE2UAO",
 "industry": "医療、福祉",
+"institution_name": "令和８年度病院勤務者勤務環境改善事業・救急医療体制強化事業",
 "stamp": "2027-05-31T14:59:00.000Z",
 "subsidy_rate": "1/2（施設・設備整備事業は2/3）",
 "use_purpose": "雇用・職場環境を改善したい / 設備整備・IT導入をしたい"
@@ -1379,6 +1506,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003ZH5uUAG",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "中小企業デジタル導入促進補助事業",
 "stamp": "2027-01-29T14:59:00.000Z",
 "subsidy_rate": "助成対象経費の2分の1以内（小規模企業者による申請、または環境負荷軽減に資するツールを導入する事業者の申請の場合は3分の2以内）",
 "use_purpose": "設備整備・IT導入をしたい"
@@ -1387,6 +1515,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003ePpBUAU",
 "industry": "医療、福祉",
+"institution_name": "東京都入退院時連携強化事業",
 "stamp": "2026-12-31T14:59:00.000Z",
 "subsidy_rate": "1/2または3/4",
 "use_purpose": "人材育成を行いたい"
@@ -1395,6 +1524,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003kp5pUAA",
 "industry": "医療、福祉",
+"institution_name": "東京都救命救急センター施設整備等補助事業（運営費）",
 "stamp": "2040-12-31T03:00:00.000Z",
 "subsidy_rate": "交付要綱等を参照とする。",
 "use_purpose": "イベント・事業運営支援がほしい"
@@ -1403,6 +1533,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003kpQnUAI",
 "industry": "医療、福祉",
+"institution_name": "東京都救命救急センター施設整備等補助事業（運営費）",
 "stamp": "2040-12-31T03:00:00.000Z",
 "subsidy_rate": "交付要綱等を参照とする。",
 "use_purpose": "イベント・事業運営支援がほしい"
@@ -1411,6 +1542,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003kpc5UAA",
 "industry": "医療、福祉",
+"institution_name": "東京都救命救急センター施設整備等補助事業（運営費）",
 "stamp": "2040-12-31T03:00:00.000Z",
 "subsidy_rate": "交付要綱等を参照とする。",
 "use_purpose": "イベント・事業運営支援がほしい"
@@ -1419,6 +1551,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003l6UrUAI",
 "industry": "医療、福祉",
+"institution_name": "医療分野における業務効率化・職場環境改善支援事業",
 "stamp": "2027-05-31T14:59:00.000Z",
 "subsidy_rate": "4/5",
 "use_purpose": "雇用・職場環境を改善したい / 設備整備・IT導入をしたい"
@@ -1427,6 +1560,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003n4bqUAA",
 "industry": "医療、福祉",
+"institution_name": "臨床研修費等補助金",
 "stamp": "2027-07-31T14:59:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "人材育成を行いたい"
@@ -1435,6 +1569,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003ps4fUAA",
 "industry": "複合サービス事業 / サービス業（他に分類されないもの） / 卸売業、小売業 / 宿泊業、飲食サービス業",
+"institution_name": "女性活躍のための施設整備助成金",
 "stamp": "2027-02-26T14:59:00.000Z",
 "subsidy_rate": "2/3",
 "use_purpose": "雇用・職場環境を改善したい / 設備整備・IT導入をしたい"
@@ -1443,6 +1578,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ0000040nWHUAY",
 "industry": "医療、福祉",
+"institution_name": "居宅介護支援事業所経営改善等支援",
 "stamp": "2027-03-19T14:59:00.000Z",
 "subsidy_rate": "１については、助成対象と認められる経費の３／４、２，３については１０/１０",
 "use_purpose": "雇用・職場環境を改善したい"
@@ -1451,6 +1587,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ00000458U5UAI",
 "industry": "分類不能の産業",
+"institution_name": "居宅介護支援事業所再就業等支援事業（介護と仕事の両立支援奨励金）",
 "stamp": "2027-03-31T14:59:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "雇用・職場環境を改善したい"
@@ -1459,6 +1596,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ0000046M0LUAU",
 "industry": "学術研究、専門・技術サービス業",
+"institution_name": "ポスト５Ｇ情報通信システム基盤強化研究開発事業",
 "stamp": "2027-01-12T03:00:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "研究開発・実証事業を行いたい"
@@ -1467,6 +1605,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ0000047HWTUA2",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 公務（他に分類されるものを除く） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "四日市市燃料電池自動車導入促進補助金",
 "stamp": "2027-03-31T08:15:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "新たな事業を行いたい / 雇用・職場環境を改善したい / 災害（自然災害、感染症等）支援がほしい / 設備整備・IT導入をしたい / エコ・SDGs活動支援がほしい"
@@ -1475,6 +1614,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004CHdtUAG",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 公務（他に分類されるものを除く） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "四日市市中小企業脱炭素経営支援事業費補助金",
 "stamp": "2027-03-31T08:15:00.000Z",
 "subsidy_rate": "現状把握及び計画策定事業　補助率　２分の１\t補助上限額　40万円、ＳＢＴ認定取得事業　補助率　２分の１　補助上限額　20万円",
 "use_purpose": "新たな事業を行いたい / 販路拡大・海外展開をしたい / イベント・事業運営支援がほしい / 事業を引き継ぎたい / 資金繰りを改善したい / 雇用・職場環境を改善したい / 災害（自然災害、感染症等）支援がほしい / 安全・防災対策支援がほしい / まちづくり・地域振興支援がほしい / 設備整備・IT導入をしたい / エコ・SDGs活動支援がほしい"
@@ -1483,6 +1623,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004HZ0fUAG",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "都城市中小企業退職金等共済加入促進事業補助金",
 "stamp": "2027-01-31T15:00:00.000Z",
 "subsidy_rate": "※補助金上限額及び補助率については、補助金サマリーの「補助対象経費及び補助金の額」を参照してください。",
 "use_purpose": "雇用・職場環境を改善したい"
@@ -1491,6 +1632,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004HcxpUAC",
 "industry": "建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 卸売業、小売業 / 金融業、保険業 / 学術研究、専門・技術サービス業 / 生活関連サービス業、娯楽業 / 医療、福祉",
+"institution_name": "グローバルサウス未来志向型共創等事業費補助金",
 "stamp": "2027-01-22T03:00:00.000Z",
 "subsidy_rate": "１／２以内、中小企業は２／３以内",
 "use_purpose": "販路拡大・海外展開をしたい"
@@ -1499,6 +1641,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004IHhdUAG",
 "industry": "医療、福祉",
+"institution_name": "在宅訪問実施薬局における防犯機器等導入支援事業",
 "stamp": "2026-12-31T15:00:00.000Z",
 "subsidy_rate": "1/2",
 "use_purpose": "雇用・職場環境を改善したい / 設備整備・IT導入をしたい"
@@ -1507,6 +1650,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004IXpdUAG",
 "industry": "学術研究、専門・技術サービス業",
+"institution_name": "P23007_研究開発型スタートアップの起業・経営人材確保等支援事業",
 "stamp": "2027-01-26T03:00:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "研究開発・実証事業を行いたい"
@@ -1515,22 +1659,16 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004LT4jUAG",
 "industry": "学術研究、専門・技術サービス業",
+"institution_name": "ポスト５Ｇ情報通信システム基盤強化研究開発事業",
 "stamp": "2027-01-25T03:00:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "研究開発・実証事業を行いたい"
-},
-"a0WfQ000004MkbNUAS": {
-"first": "2026-12-28",
-"front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004MkbNUAS",
-"industry": "分類不能の産業",
-"stamp": "2027-01-29T09:00:00.000Z",
-"subsidy_rate": "原則1／2",
-"use_purpose": "新たな事業を行いたい"
 },
 "a0WfQ000004MnxRUAS": {
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004MnxRUAS",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 公務（他に分類されるものを除く） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "令和８年度GX戦略地域制度におけるコンビナート等再生に向けた事業化促進事業（コンビナート等再生Pre-FEED補助金）",
 "stamp": "2027-01-29T09:00:00.000Z",
 "subsidy_rate": "原則1/2以内",
 "use_purpose": "新たな事業を行いたい"
@@ -1539,6 +1677,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004OAWzUAO",
 "industry": "学術研究、専門・技術サービス業",
+"institution_name": "P23007_研究開発型スタートアップの起業・経営人材確保等支援事業",
 "stamp": "2027-01-26T03:00:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "研究開発・実証事業を行いたい"
@@ -1547,6 +1686,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004OExBUAW",
 "industry": "学術研究、専門・技術サービス業",
+"institution_name": "P23007_研究開発型スタートアップの起業・経営人材確保等支援事業",
 "stamp": "2027-01-26T03:00:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "研究開発・実証事業を行いたい"
@@ -1555,6 +1695,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004OKWLUA4",
 "industry": "医療、福祉",
+"institution_name": "東京都生産性向上・職場環境整備等支援事業補助金　消費税仕入控除税額報告",
 "stamp": "2027-05-31T14:59:00.000Z",
 "subsidy_rate": "10分の10",
 "use_purpose": "雇用・職場環境を改善したい / 設備整備・IT導入をしたい"
@@ -1563,6 +1704,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004PHPxUAO",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 公務（他に分類されるものを除く） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "令和８年度二酸化炭素排出抑制対策事業費等補助金 脱炭素型循環経済システム構築促進事業 （うち、プラスチック等資源循環システム構築実証事業）",
 "stamp": "2027-02-08T07:00:00.000Z",
 "subsidy_rate": "1/2以内、または1/3以内（公募要領参照）",
 "use_purpose": "新たな事業を行いたい / 販路拡大・海外展開をしたい / イベント・事業運営支援がほしい / 事業を引き継ぎたい / 研究開発・実証事業を行いたい / 人材育成を行いたい / 資金繰りを改善したい / 雇用・職場環境を改善したい / 災害（自然災害、感染症等）支援がほしい / 安全・防災対策支援がほしい / まちづくり・地域振興支援がほしい / 設備整備・IT導入をしたい / エコ・SDGs活動支援がほしい / 教育・子育て・少子化支援がほしい / スポーツ・文化支援がほしい"
@@ -1571,6 +1713,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004PoIfUAK",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 公務（他に分類されるものを除く） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "二酸化炭素排出抑制対策等補助金",
 "stamp": "2027-02-15T05:00:00.000Z",
 "subsidy_rate": "①中小企業基本法第2条第1項に規定する中小企業者に補助する場合は1/2　　　　　　　　 ②①で規定する者以外に補助する場合は1/3",
 "use_purpose": "新たな事業を行いたい / 研究開発・実証事業を行いたい"
@@ -1579,6 +1722,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004REW1UAO",
 "industry": "医療、福祉",
+"institution_name": "東京都介護老人保健施設等整備資金利子補給事業",
 "stamp": "2027-02-26T14:59:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "資金繰りを改善したい"
@@ -1587,6 +1731,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004RFGnUAO",
 "industry": "医療、福祉",
+"institution_name": "東京都介護老人保健施設等整備資金利子補給事業",
 "stamp": "2027-02-26T14:59:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "資金繰りを改善したい"
@@ -1595,6 +1740,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004RFQTUA4",
 "industry": "医療、福祉",
+"institution_name": "東京都介護老人保健施設等整備資金利子補給事業",
 "stamp": "2027-02-26T14:59:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "資金繰りを改善したい"
@@ -1603,6 +1749,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004RG4nUAG",
 "industry": "医療、福祉",
+"institution_name": "東京都介護老人保健施設等整備資金利子補給事業",
 "stamp": "2027-02-26T14:59:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "資金繰りを改善したい"
@@ -1611,6 +1758,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004SNKLUA4",
 "industry": "医療、福祉",
+"institution_name": "医療機関診療情報サイバーセキュリティ対策支援事業",
 "stamp": "2027-02-26T14:59:00.000Z",
 "subsidy_rate": "２/３",
 "use_purpose": "新たな事業を行いたい"
@@ -1619,6 +1767,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004SP1BUAW",
 "industry": "医療、福祉",
+"institution_name": "病院診療情報デジタル推進事業",
 "stamp": "2027-03-05T14:59:00.000Z",
 "subsidy_rate": "200床以上の病院：1/2　200床未満の病院：3/4",
 "use_purpose": "新たな事業を行いたい"
@@ -1627,6 +1776,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004TGALUA4",
 "industry": "複合サービス事業 / サービス業（他に分類されないもの） / 公務（他に分類されるものを除く） / 分類不能の産業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "インキュベーション施設支援機能強化事業",
 "stamp": "2027-01-07T14:59:00.000Z",
 "subsidy_rate": "2/3 以内",
 "use_purpose": "新たな事業を行いたい / イベント・事業運営支援がほしい / 設備整備・IT導入をしたい"
@@ -1635,6 +1785,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004U5zFUAS",
 "industry": "医療、福祉",
+"institution_name": "勤務環境改善医師派遣等推進事業",
 "stamp": "2027-03-31T14:59:00.000Z",
 "subsidy_rate": "10/10（資産形成経費は9/10）",
 "use_purpose": "雇用・職場環境を改善したい / 設備整備・IT導入をしたい"
@@ -1643,6 +1794,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004W0x3UAC",
 "industry": "サービス業（他に分類されないもの） / 生活関連サービス業、娯楽業",
+"institution_name": "川越市住宅改修補助金",
 "stamp": "2026-12-28T07:30:00.000Z",
 "subsidy_rate": "改修工事費用（税抜き20万円以上）の５％",
 "use_purpose": "まちづくり・地域振興支援がほしい"
@@ -1651,6 +1803,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004WLztUAG",
 "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "令和8年度第２回　ふくいの逸品創造ファンド事業",
 "stamp": "2027-01-29T08:00:00.000Z",
 "subsidy_rate": "1/2、2/3",
 "use_purpose": "新たな事業を行いたい / 販路拡大・海外展開をしたい"
@@ -1659,6 +1812,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004XbmTUAS",
 "industry": "建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 卸売業、小売業 / 金融業、保険業 / 学術研究、専門・技術サービス業 / 生活関連サービス業、娯楽業 / 医療、福祉",
+"institution_name": "【二次公募】令和7年度補正グローバルサウス未来志向型共創等事業（大型実証　ASEAN加盟国）",
 "stamp": "2027-01-22T03:00:00.000Z",
 "subsidy_rate": "中小企業２／３、中小企業以外１／２",
 "use_purpose": "販路拡大・海外展開をしたい"
@@ -1667,6 +1821,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004YQ93UAG",
 "industry": "製造業 / 情報通信業 / サービス業（他に分類されないもの） / 運輸業、郵便業 / 卸売業、小売業 / 学術研究、専門・技術サービス業",
+"institution_name": "【北海道旭川市】旭川市工業等振興促進条例に基づく助成等",
 "stamp": "2027-09-30T08:00:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "新たな事業を行いたい / 雇用・職場環境を改善したい / まちづくり・地域振興支援がほしい / 設備整備・IT導入をしたい / エコ・SDGs活動支援がほしい"
@@ -1675,6 +1830,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004YQPBUA4",
 "industry": "情報通信業 / 学術研究、専門・技術サービス業",
+"institution_name": "旭川市 IT・デザイン関連企業 進出支援補助金",
 "stamp": "2027-03-31T08:00:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "新たな事業を行いたい / 雇用・職場環境を改善したい / まちづくり・地域振興支援がほしい / 設備整備・IT導入をしたい"
@@ -1683,6 +1839,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004dhFhUAI",
 "industry": "学術研究、専門・技術サービス業",
+"institution_name": "ポスト５Ｇ情報通信システム基盤強化研究開発事業",
 "stamp": "2027-02-26T03:00:00.000Z",
 "subsidy_rate": null,
 "use_purpose": "研究開発・実証事業を行いたい"
@@ -1691,6 +1848,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004gVI1UAM",
 "industry": "建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 分類不能の産業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "BCP実践促進助成金(連携型）",
 "stamp": "2027-01-27T08:00:00.000Z",
 "subsidy_rate": "助成対象経費の3/4以内（詳細については募集要項を参照）",
 "use_purpose": "安全・防災対策支援がほしい"
@@ -1699,6 +1857,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004gVI2UAM",
 "industry": "建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 分類不能の産業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "BCP実践促進助成金",
 "stamp": "2027-01-27T08:00:00.000Z",
 "subsidy_rate": "助成対象経費の3/4、4/5以内のいずれか（詳細については募集要項を参照）",
 "use_purpose": "安全・防災対策支援がほしい"
@@ -1707,6 +1866,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004gVI3UAM",
 "industry": "建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 分類不能の産業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+"institution_name": "サイバーセキュリティ対策促進助成金",
 "stamp": "2027-01-27T08:00:00.000Z",
 "subsidy_rate": "助成対象経費の2/3以内（詳細については募集要項を参照）",
 "use_purpose": "安全・防災対策支援がほしい"
@@ -1715,6 +1875,7 @@
 "first": "2026-12-28",
 "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004kR2vUAE",
 "industry": "医療、福祉",
+"institution_name": "病院診療情報デジタル推進事業",
 "stamp": "2027-03-05T14:59:00.000Z",
 "subsidy_rate": "3/4",
 "use_purpose": "新たな事業を行いたい"
