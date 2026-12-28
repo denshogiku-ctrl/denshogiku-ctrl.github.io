@@ -35,13 +35,28 @@ def place(title,inst,area,owner):
         if not p and town:p=owner[town][0]
         return (p,town if p in owner.get(town,()) else '') if p else ('全国','')
     return area,town
+# 詳しい説明を読んでも分からず、自治体のサイトで確かめたもの
+KNOWN=[(re.compile('SDGsファイナンス支援|在宅人工呼吸器使用難病患者非常用電源'),'東京都')]
+def hint(title,d):
+    """「全国」と登録された制度の説明から、実は1つの自治体だけのものを見分ける。分からなければ「?」。"""
+    for k,p in KNOWN:
+        if k.search(title):return p
+    a=d.get('target_area_detail') or ''
+    ps=[p for p in PREF if p in a]
+    if len(ps)==1:return ps[0]
+    t=re.sub(r'<[^>]+>','',' '.join(str(d.get(k) or '') for k in('subsidy_catch_phrase','detail','target_area_detail')))
+    if not re.search(r'(?<![一-龥])(都|道|府|県|市|区|町|村)内(に|の|で|事業|中小|企業)',t):return ''
+    if re.search(r'(?<![一-龥])都内(に|の|で|事業|中小|企業)',t):return '東京都'
+    ps=[p for p in PREF if p in t];return ps[0] if len(ps)==1 else '?'
 def rate(s):
     """「1/2」だけだと表計算ソフトが日付に変えるので、書き方を変える。"""
     s=clean(s or '');m=re.fullmatch(r'(\d+)[/／](\d+)',s)
     if m:return f'{m[2]}分の{m[1]}'
     return s if len(s)<=40 else s[:38]+'…'
 def row(x,first,owner):
+    h=x.get('hint') if '全国' in (x.get('target_area_search') or '') else ''
     where,town=place(x['title'],x.get('institution_name') or '',x.get('target_area_search') or '',owner)
+    if h and where=='全国':where='' if h=='?' else h
     e=day(x.get('acceptance_end_datetime'))
     m=x.get('subsidy_max_limit') or 0
     return dict(zip(HEAD,[x['title'].strip(),kind(x['title']),where,m or '',e.isoformat() if e else '',limit(x.get('target_number_of_employees')),
@@ -55,11 +70,11 @@ def search(k):
 def detail(i,x,c):
     """詳細は添付ファイルごと返ってきて重いので、締切が変わったときだけ取り直す。"""
     stamp=x.get('acceptance_end_datetime');first=c.get('first',TODAY.isoformat())
-    if c.get('stamp')==stamp and 'institution_name' in c:return c
+    if c.get('stamp')==stamp and 'hint' in c:return c
     try:d=(get(f'{API}/id/{i}').get('result') or [{}])[0]
     except Exception as e:
         print('詳細を取れませんでした。次回やり直します',i,e);return {**c,'stamp':None,'first':first}
-    return {'stamp':stamp,'first':first,**{k:d.get(k) for k in('industry','use_purpose','subsidy_rate','front_subsidy_detail_page_url','institution_name')}}
+    return {'stamp':stamp,'first':first,'hint':hint(x['title'],d),**{k:d.get(k) for k in('industry','use_purpose','subsidy_rate','front_subsidy_detail_page_url','institution_name')}}
 def clean(v):return re.sub(r'\s+',' ',str(v)).strip()
 def main():
     found={}
@@ -80,5 +95,5 @@ def main():
     with open(D/'seido.csv','w',encoding='utf-8',newline='') as f:
         w=csv.DictWriter(f,HEAD);w.writeheader();w.writerows({k:clean(r.get(k,'')) for k in HEAD} for r in rows)
     cp.write_text(json.dumps(new,ensure_ascii=False,indent=0,sort_keys=True))
-    print(len(found),len(live),len(rows))
+    print(len(found),len(live),len(rows));print('地域を直したもの',[(live[i]['title'][:30],c['hint'],live[i].get('target_area_search','')[:8]) for i,c in new.items() if c.get('hint') and '全国' in (live[i].get('target_area_search') or '')])
 if __name__=='__main__':main()

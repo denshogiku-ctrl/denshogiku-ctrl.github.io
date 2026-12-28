@@ -7,6 +7,12 @@ SLUG=dict(zip(PREF,'hokkaido aomori iwate miyagi akita yamagata fukushima ibarak
 P2=HEAD[:HEAD.index('市区町村')+1]
 MOKU={'capex':'設備整備・IT導入をしたい','it_intro':'設備整備・IT導入をしたい','it':'設備整備・IT導入をしたい','market':'販路拡大・海外展開をしたい','export':'販路拡大・海外展開をしたい','hr':'雇用・職場環境を改善したい','training':'人材育成を行いたい','startup':'新たな事業を行いたい','rd':'研究開発・実証事業を行いたい','energy':'エコ・SDGs活動支援がほしい','env':'エコ・SDGs活動支援がほしい','succession':'事業を引き継ぎたい'}
 KIGEN={'rolling':'随時受付','until_budget':'予算がなくなると終了','fiscal_year':'年度ごとの受付'}
+# 会社や店が使うものではない制度と、一覧に出しても役に立たない見出し
+OUT=re.compile(r'移住|就業支援金|セーフティネット保証|信用保証|融資制度|先端設備等導入計画|会に参加される方|受験料|奨学金|^【国】|水道未普及|自治会|遊休農地')
+def title(t):
+    t=clean(t);t=re.sub(r'^(【[^】]*】)?\s*補助金・助成金\s*[:：]\s*','',t)
+    if t.startswith('「') and t.endswith('」') and t.count('「')==1:t=t[1:-1]
+    return re.sub(r'(のご案内|について)$','',t).strip()
 def norm(t):
     t=unicodedata.normalize('NFKC',t);t=re.sub(r'【.*?】|\(.*?\)|令和\d+年度|\d{4}年度|について|のご案内|の募集|\s','',t)
     return re.sub(r'[「」『』・\-_ー~〜!！]','',t)
@@ -16,12 +22,12 @@ def local_row(x,day):
     k=x.get('deadline_kind');note='' if x.get('application_deadline') else KIGEN.get(k,'締切は公式ページで確認')
     d=clean(x.get('description') or '');d=d if len(d)<=80 else d[:78]+'…'
     ps=list(dict.fromkeys(MOKU[p] for p in x.get('purposes') or [] if p in MOKU))
-    t=clean(x['title']);kind=next((w for w in('奨励金','助成金','給付金') if w in t),'補助金')
+    t=title(x['title']);kind=next((w for w in('奨励金','助成金','給付金') if w in t),'補助金')
     ind='農業、林業 / 漁業' if set(x.get('categories') or [])=={'agriculture'} else ''
     return dict(zip(P2,[t,kind,'',x.get('maximum_amount') or '',(x.get('application_deadline') or '')[:10],'',ind,' / '.join(ps),rate(x.get('subsidy_rate')),x.get('detailed_url') or '','',day,'サイタくん','','。'.join(s for s in(note,d) if s),x.get('municipality') or '']))
 def keep(x):
     e=(x.get('application_deadline') or '')[:10]
-    return x.get('gov_level') in('prefecture','municipal') and x.get('is_open',True) and x.get('record_kind') in(None,'program','unknown') and x.get('support_type') not in('loan','guarantee','interest_subsidy','tax') and x.get('title') and x.get('detailed_url') and (not e or e>=TODAY.isoformat())
+    return x.get('gov_level') in('prefecture','municipal') and x.get('is_open',True) and x.get('record_kind') in(None,'program','unknown') and x.get('support_type') not in('loan','credit_guarantee','interest_subsidy','tax','equity','crowdfunding') and x.get('title') and len(title(x['title']))>=5 and not re.fullmatch(r'.{2,3}[都道府県].{1,6}[市区町村]',title(x['title'])) and not OUT.search(x['title']) and x.get('detailed_url') and (not e or e>=TODAY.isoformat())
 def owners(items):
     o=collections.defaultdict(set)
     for x in items:
@@ -36,12 +42,12 @@ def build(items,national,day):
         base.append(r)
     out={}
     for p in PREF:
-        rows=[r for r in base if '全国' in r['地域'] or p in r['地域']]
-        seen=[(r['市区町村'],norm(r['制度名'])) for r in rows if '全国' not in r['地域']]
-        for x in items:
+        rows=[r for r in base if '全国' in r['地域'] or p in r['地域']] # 地域が空のもの(判定できない)は出さない
+        seen=[(r['市区町村'],norm(r['制度名'])) for r in rows]
+        for x in sorted(items,key=lambda x:x.get('gov_level')!='prefecture'):
             if p not in(x.get('prefectures') or []) or not keep(x):continue
             r=local_row(x,day);r['地域']=p;n=norm(r['制度名'])
-            if any(m==r['市区町村'] and same(n,o) for m,o in seen):continue
+            if any(m in('',r['市区町村']) and same(n,o) for m,o in seen):continue
             seen.append((r['市区町村'],n));rows.append(r)
         rows.sort(key=lambda r:(r['締切'] or '9999',r['制度名']));out[p]=rows
     return out
@@ -54,7 +60,7 @@ def main():
     fp=D/'first_seen.json';first=json.loads(fp.read_text()) if fp.exists() else {}
     fresh=not first;now={str(x['id']):first.get(str(x['id']),'' if fresh else TODAY.isoformat()) for x in items}
     fp.write_text(json.dumps(now,sort_keys=True,indent=0))
-    byurl={(x.get('detailed_url'),clean(x.get('title') or '')):now[str(x['id'])] for x in items}
+    byurl={(x.get('detailed_url'),title(x.get('title') or '')):now[str(x['id'])] for x in items}
     with open(D/'seido.csv',encoding='utf-8') as f:national=list(csv.DictReader(f))
     (D/'towns.json').write_text(json.dumps(owners(items),ensure_ascii=False,indent=0))
     out=build(items,national,day);(D/'pref').mkdir(exist_ok=True)
