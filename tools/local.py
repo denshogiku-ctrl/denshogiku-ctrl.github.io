@@ -1,7 +1,7 @@
 """県と市区町村の制度を「サイタくん」の公開データ(CDLA-Permissive-2.0)から取り込み、都道府県ごとのCSVを作る。"""
 import collections,csv,json,re,sys,unicodedata,urllib.request
 from pathlib import Path
-from update import D,HEAD,PREF,TODAY,clean,place
+from update import D,HEAD,PREF,TODAY,SKIP,clean,place
 URL='https://www.subsidy-support.tech/data/subsidies/all'
 SLUG=dict(zip(PREF,'hokkaido aomori iwate miyagi akita yamagata fukushima ibaraki tochigi gunma saitama chiba tokyo kanagawa niigata toyama ishikawa fukui yamanashi nagano gifu shizuoka aichi mie shiga kyoto osaka hyogo nara wakayama tottori shimane okayama hiroshima yamaguchi tokushima kagawa ehime kochi fukuoka saga nagasaki kumamoto oita miyazaki kagoshima okinawa'.split()))
 P2=HEAD[:HEAD.index('市区町村')+1]
@@ -27,7 +27,7 @@ def local_row(x,day):
     return dict(zip(P2,[t,kind,'',x.get('maximum_amount') or '',(x.get('application_deadline') or '')[:10],'',ind,' / '.join(ps),rate(x.get('subsidy_rate')),x.get('detailed_url') or '','',day,'サイタくん','','。'.join(s for s in(note,d) if s),x.get('municipality') or '']))
 def keep(x):
     e=(x.get('application_deadline') or '')[:10]
-    return x.get('gov_level') in('prefecture','municipal') and x.get('is_open',True) and x.get('record_kind') in(None,'program','unknown') and x.get('support_type') not in('loan','credit_guarantee','interest_subsidy','tax','equity','crowdfunding') and x.get('title') and len(title(x['title']))>=5 and not re.fullmatch(r'.{2,3}[都道府県].{1,6}[市区町村]',title(x['title'])) and not OUT.search(x['title']) and x.get('detailed_url') and (not e or e>=TODAY.isoformat())
+    return x.get('gov_level') in('prefecture','municipal') and x.get('is_open',True) and x.get('record_kind') in(None,'program','unknown') and x.get('support_type') not in('loan','credit_guarantee','interest_subsidy','tax','equity','crowdfunding') and x.get('title') and len(title(x['title']))>=5 and not re.fullmatch(r'.{2,3}[都道府県].{1,6}[市区町村]',title(x['title'])) and not OUT.search(x['title']) and not SKIP.search(x['title']) and x.get('detailed_url') and (not e or e>=TODAY.isoformat())
 def owners(items):
     o=collections.defaultdict(set)
     for x in items:
