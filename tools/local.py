@@ -8,7 +8,13 @@ P2=HEAD[:HEAD.index('市区町村')+1]
 MOKU={'capex':'設備整備・IT導入をしたい','it_intro':'設備整備・IT導入をしたい','it':'設備整備・IT導入をしたい','market':'販路拡大・海外展開をしたい','export':'販路拡大・海外展開をしたい','hr':'雇用・職場環境を改善したい','training':'人材育成を行いたい','startup':'新たな事業を行いたい','rd':'研究開発・実証事業を行いたい','energy':'エコ・SDGs活動支援がほしい','env':'エコ・SDGs活動支援がほしい','succession':'事業を引き継ぎたい'}
 KIGEN={'rolling':'随時受付','until_budget':'予算がなくなると終了','fiscal_year':'年度ごとの受付'}
 # 会社や店が使うものではない制度と、一覧に出しても役に立たない見出し
-OUT=re.compile(r'移住|就業支援金|セーフティネット保証|信用保証|融資制度|先端設備等導入計画|会に参加される方|受験料|奨学|^【国】|水道未普及|自治会|遊休農地')
+OUT=re.compile(r'移住|就業支援金|セーフティネット保証|信用保証|融資制度|先端設備等導入計画|会に参加される方|受験料|奨学|^【国】|水道未普及|自治会|遊休農地|任期[0-9０-９]|補助員の?.{0,6}募集|ひとり親|要綱.{0,30}(改正|制定)')
+# 県の制度として届くが、名前の頭に市町村名がある制度
+CITYNAME=re.compile(r'^(?:令和\d+年度)?\s*【?(?:.{2,3}[都道府県])?([一-龥ぁ-んァ-ヶ]{1,6}?[市町村])(?![町村区場民内])')
+def town_of(t):
+    if re.match('【?京都市',t):return '京都市'
+    m=CITYNAME.match(t)
+    return m[1] if m and not re.search('農|漁|都市|山村|部|見本|県|区',m[1]) else ''
 def title(t):
     t=clean(t);t=re.sub(r'^(【[^】]*】)?\s*補助金・助成金\s*[:：]\s*','',t)
     if t.startswith('「') and t.endswith('」') and t.count('「')==1:t=t[1:-1]
@@ -49,6 +55,8 @@ def build(items,national,day):
             r=local_row(x,day);r['地域']=p;n=norm(r['制度名'])
             if any(m in('',r['市区町村']) and same(n,o) for m,o in seen):continue
             seen.append((r['市区町村'],n));rows.append(r)
+        for i,r in enumerate(rows):
+            if not r['市区町村'] and r['地域']==p and town_of(r['制度名']):rows[i]={**r,'市区町村':town_of(r['制度名'])}
         rows.sort(key=lambda r:(r['締切'] or '9999',r['制度名']));out[p]=rows
     return out
 def main():
