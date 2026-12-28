@@ -57,6 +57,9 @@ def build(items,national,day):
             seen.append((r['市区町村'],n));rows.append(r)
         for i,r in enumerate(rows):
             if not r['市区町村'] and r['地域']==p and town_of(r['制度名']):rows[i]={**r,'市区町村':town_of(r['制度名'])}
+        uniq={}
+        for r in rows:uniq.setdefault((norm(r['制度名']),r['市区町村'],r['締切'],r['公式ページ']),r) # 市区町村を埋めた後に重なった行を1つにする
+        rows=list(uniq.values())
         rows.sort(key=lambda r:(r['締切'] or '9999',r['制度名']));out[p]=rows
     return out
 def main():
