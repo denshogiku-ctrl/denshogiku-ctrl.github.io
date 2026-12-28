@@ -45,7 +45,7 @@ def build(items,national,day):
         rows=[r for r in base if '全国' in r['地域'] or p in r['地域']] # 地域が空のもの(判定できない)は出さない
         seen=[(r['市区町村'],norm(r['制度名'])) for r in rows]
         for x in sorted(items,key=lambda x:x.get('gov_level')!='prefecture'):
-            if p not in(x.get('prefectures') or []) or not keep(x):continue
+            if p not in(x.get('prefectures') or []) or not keep(x) or any(q!=p and q+'内' in x['title'] for q in PREF):continue
             r=local_row(x,day);r['地域']=p;n=norm(r['制度名'])
             if any(m in('',r['市区町村']) and same(n,o) for m,o in seen):continue
             seen.append((r['市区町村'],n));rows.append(r)
