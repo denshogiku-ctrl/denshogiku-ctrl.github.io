@@ -3,10 +3,10 @@ import csv;from pathlib import Path
 CK='2026-12-28';B='https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/'
 K=B+'koyou_roudou/koyou/kyufukin/'
 R=[]
-def a(n,kind,area,mx,end,emp,ind,use,rate,url,note,src='厚生労働省',need='○'):R.append([n,kind,area,mx,end,emp,ind,use,rate,url,CK,CK,src,need,note])
-a('小規模事業者持続化補助金(一般型・通常枠)次回','補助金','全国',500000,'',20,'','販路拡大・海外展開をしたい','2/3','https://r6.jizokukahojokin.info/','次回の日程は未発表。第20回は2026年12月15日に終了。人数の基準は業種で5人か20人','補助金事務局','')
+def a(n,kind,area,mx,end,emp,ind,use,rate,url,note,src='厚生労働省',need='○',new=False):R.append([n,kind,area,mx,end,emp,ind,use,rate,url,CK if new else '',CK,src,need,note])
+a('小規模事業者持続化補助金(一般型・通常枠)次回','補助金','全国',500000,'',20,'','販路拡大・海外展開をしたい','3分の2','https://r6.jizokukahojokin.info/','次回の日程は未発表。第20回は2026年12月15日に終了。人数の基準は業種で5人か20人','補助金事務局','')
 a('デジタル化・AI導入補助金2026(通常枠・インボイス枠・複数者連携枠)','補助金','全国',4500000,'2027-01-07','','','設備整備・IT導入をしたい','1/2〜4/5','https://mirasapo-plus.go.jp/subsidy/ithojo/','17時締切。上限額と補助率は枠で違う。2027年1月4日10時まで申請システムが停止','中小企業庁','')
-a('デジタル化・AI導入補助金2026(セキュリティ対策推進枠)','補助金','全国','','2027-03-04','','','設備整備・IT導入をしたい','','https://mirasapo-plus.go.jp/subsidy/ithojo/','上限額と補助率は公式ページで確認','中小企業庁','')
+a('デジタル化・AI導入補助金2026(セキュリティ対策推進枠)','補助金','全国',1500000,'2027-01-07','','','設備整備・IT導入をしたい','小規模は3分の2以内、中小は2分の1以内','https://it-shien.smrj.go.jp/applicant/subsidy/security/','17時締切。2027年1月4日10時まで申請システムが停止','中小企業庁','')
 a('業務改善助成金(次回)','助成金','全国','','','','','雇用・職場環境を改善したい','','https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/package_00007.html','今年度の受付は2026年11月30日に終了。次回は最低賃金の時期に合わせて発表を確認')
 for n,ind,use,u,note in [
 ('キャリアアップ助成金(正社員化コース)','','雇用',B+'koyou_roudou/part_haken/jigyounushi/career.html','有期雇用などの従業員を正社員にする'),
