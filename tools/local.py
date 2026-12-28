@@ -1,10 +1,10 @@
 """県と市区町村の制度を「サイタくん」の公開データ(CDLA-Permissive-2.0)から取り込み、都道府県ごとのCSVを作る。"""
 import collections,csv,json,re,sys,unicodedata,urllib.request
 from pathlib import Path
-from update import D,HEAD,PREF,TODAY,clean
+from update import D,HEAD,PREF,TODAY,clean,place
 URL='https://www.subsidy-support.tech/data/subsidies/all'
 SLUG=dict(zip(PREF,'hokkaido aomori iwate miyagi akita yamagata fukushima ibaraki tochigi gunma saitama chiba tokyo kanagawa niigata toyama ishikawa fukui yamanashi nagano gifu shizuoka aichi mie shiga kyoto osaka hyogo nara wakayama tottori shimane okayama hiroshima yamaguchi tokushima kagawa ehime kochi fukuoka saga nagasaki kumamoto oita miyazaki kagoshima okinawa'.split()))
-P2=HEAD+['市区町村']
+P2=HEAD[:HEAD.index('市区町村')+1]
 MOKU={'capex':'設備整備・IT導入をしたい','it_intro':'設備整備・IT導入をしたい','it':'設備整備・IT導入をしたい','market':'販路拡大・海外展開をしたい','export':'販路拡大・海外展開をしたい','hr':'雇用・職場環境を改善したい','training':'人材育成を行いたい','startup':'新たな事業を行いたい','rd':'研究開発・実証事業を行いたい','energy':'エコ・SDGs活動支援がほしい','env':'エコ・SDGs活動支援がほしい','succession':'事業を引き継ぎたい'}
 KIGEN={'rolling':'随時受付','until_budget':'予算がなくなると終了','fiscal_year':'年度ごとの受付'}
 def norm(t):
@@ -22,41 +22,33 @@ def local_row(x,day):
 def keep(x):
     e=(x.get('application_deadline') or '')[:10]
     return x.get('gov_level') in('prefecture','municipal') and x.get('is_open',True) and x.get('record_kind') in(None,'program','unknown') and x.get('support_type') not in('loan','guarantee','interest_subsidy','tax') and x.get('title') and x.get('detailed_url') and (not e or e>=TODAY.isoformat())
+def owners(items):
+    o=collections.defaultdict(set)
+    for x in items:
+        if x.get('municipality'):o[x['municipality']].update(p for p in x.get('prefectures') or [] if p in SLUG)
+    return {t:sorted(ps) for t,ps in sorted(o.items()) if ps}
 def build(items,national,day):
     """都道府県ごとの行を作る。Jグランツ側の制度名に市の名前があれば、市区町村の欄に入れる。"""
-    towns=collections.defaultdict(set)
-    for x in items:
-        if x.get('municipality'):
-            for p in x.get('prefectures') or []:towns[p].add(x['municipality'])
-    owner=collections.defaultdict(set)
-    for p,ts in towns.items():
-        for t in ts:owner[t].add(p)
-    base=[]
+    owner=owners(items);base=[]
     for r in national:
-        r=dict(r);r['市区町村']=''
-        ps=[p for p in PREF if p in r['地域']]
-        if r['地域']=='全国':
-            hit=[t for t in owner if len(t)>=3 and t in r['制度名'] and len(owner[t])==1 and ('都市' not in t)]
-            if hit and r['情報源']=='Jグランツ':t=max(hit,key=len);r['市区町村'],r['地域']=t,next(iter(owner[t]))
-        elif len(ps)==1:
-            hit=[t for t in towns[ps[0]] if t in r['制度名']]
-            if hit:r['市区町村']=max(hit,key=len)
+        r=dict(r)
+        if r['情報源']=='Jグランツ':r['地域'],r['市区町村']=place(r['制度名'],r['実施機関'],r['地域'],owner)
         base.append(r)
     out={}
     for p in PREF:
         rows=[r for r in base if '全国' in r['地域'] or p in r['地域']]
-        seen=[(r['市区町村'],norm(r['制度名'])) for r in rows if '全国' not in r['地域']];urls={r['公式ページ'] for r in rows}
+        seen=[(r['市区町村'],norm(r['制度名'])) for r in rows if '全国' not in r['地域']]
         for x in items:
             if p not in(x.get('prefectures') or []) or not keep(x):continue
             r=local_row(x,day);r['地域']=p;n=norm(r['制度名'])
-            if r['公式ページ'] in urls and any(m==r['市区町村'] and same(n,o) for m,o in seen) or any(m==r['市区町村'] and same(n,o) for m,o in seen):continue
+            if any(m==r['市区町村'] and same(n,o) for m,o in seen):continue
             seen.append((r['市区町村'],n));rows.append(r)
         rows.sort(key=lambda r:(r['締切'] or '9999',r['制度名']));out[p]=rows
     return out
 def main():
     q=urllib.request.Request(URL,headers={'Accept':'application/json','User-Agent':'seido-data/1.0'})
     with urllib.request.urlopen(q,timeout=90) as r:j=json.load(r)
-    items=j['data'] if isinstance(j,dict) else j
+    items=next(v for v in j.values() if isinstance(v,list) and len(v)>1000) if isinstance(j,dict) else j
     if len(items)<3000:sys.exit(f'件数が少なすぎるため、前回のデータを残します: {len(items)}')
     day=str((j.get('updated_at') or j.get('generated_at') or TODAY.isoformat()) if isinstance(j,dict) else TODAY)[:10]
     fp=D/'first_seen.json';first=json.loads(fp.read_text()) if fp.exists() else {}
@@ -64,7 +56,11 @@ def main():
     fp.write_text(json.dumps(now,sort_keys=True,indent=0))
     byurl={(x.get('detailed_url'),clean(x.get('title') or '')):now[str(x['id'])] for x in items}
     with open(D/'seido.csv',encoding='utf-8') as f:national=list(csv.DictReader(f))
+    (D/'towns.json').write_text(json.dumps(owners(items),ensure_ascii=False,indent=0))
     out=build(items,national,day);(D/'pref').mkdir(exist_ok=True)
+    fixed={r['公式ページ']:r for rs in out.values() for r in rs if r['情報源']=='Jグランツ'}
+    with open(D/'seido.csv','w',encoding='utf-8',newline='') as f:
+        w=csv.DictWriter(f,HEAD);w.writeheader();w.writerows({k:(fixed.get(r['公式ページ']) or r).get(k,'') for k in HEAD} for r in national)
     for p,rows in out.items():
         if len(rows)>990:rows=rows[:990]
         with open(D/'pref'/f'{SLUG[p]}.csv','w',encoding='utf-8',newline='') as f:
@@ -74,7 +70,7 @@ def main():
                 w.writerow({k:clean(r.get(k,'')) for k in P2})
     # どんな値が入ってくるかの控え
     C=collections.Counter;v={k:C(str(x.get(k)) for x in items).most_common(30) for k in('gov_level','support_type','eligible_scale','record_kind','deadline_kind')}
-    v.update({k:C(y for x in items for y in x.get(k) or []).most_common(60) for k in('purposes','categories')});v['keys']=[k for k in j if k!='data'] if isinstance(j,dict) else []
+    v.update({k:C(y for x in items for y in x.get(k) or []).most_common(60) for k in('purposes','categories')});v['keys']=[k for k,w in j.items() if not isinstance(w,list)] if isinstance(j,dict) else []
     v['rows']={p:len(r) for p,r in out.items()}
     (D/'local_values.json').write_text(json.dumps(v,ensure_ascii=False,indent=1))
     print(len(items),sum(len(r) for r in out.values()),day)
